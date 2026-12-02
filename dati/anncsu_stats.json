@@ -1,6 +1,6 @@
 {
-  "aggiornato_il": "2026-12-01T16:49:28.982707+00:00",
-  "dati_al": "2026-11-05T07:51:47+00:00",
+  "aggiornato_il": "2026-12-02T22:12:46.386569+00:00",
+  "dati_al": "2026-12-01T17:11:28+00:00",
   "fonte": "https://gbvitrano.it/anncus/data/anncsu-indirizzi.parquet",
   "dati": [
     {
@@ -68,9 +68,9 @@
     },
     {
       "CODICE_ISTAT": "001021",
-      "civico_geocodificato": 922,
+      "civico_geocodificato": 923,
       "fuori_limite_comunale": 0,
-      "totale": 922,
+      "totale": 923,
       "civici_da_altri_comuni": 0
     },
     {
@@ -103,9 +103,9 @@
     },
     {
       "CODICE_ISTAT": "001035",
-      "civico_geocodificato": 2522,
+      "civico_geocodificato": 2523,
       "fuori_limite_comunale": 0,
-      "totale": 2522,
+      "totale": 2523,
       "civici_da_altri_comuni": 0
     },
     {
@@ -334,9 +334,9 @@
     },
     {
       "CODICE_ISTAT": "001093",
-      "civico_geocodificato": 2040,
+      "civico_geocodificato": 2039,
       "fuori_limite_comunale": 0,
-      "totale": 2040,
+      "totale": 2039,
       "civici_da_altri_comuni": 0
     },
     {
@@ -376,9 +376,9 @@
     },
     {
       "CODICE_ISTAT": "001104",
-      "civico_geocodificato": 1144,
+      "civico_geocodificato": 1150,
       "fuori_limite_comunale": 0,
-      "totale": 1144,
+      "totale": 1150,
       "civici_da_altri_comuni": 0
     },
     {
@@ -411,9 +411,9 @@
     },
     {
       "CODICE_ISTAT": "001115",
-      "civico_geocodificato": 6698,
+      "civico_geocodificato": 6710,
       "fuori_limite_comunale": 0,
-      "totale": 6698,
+      "totale": 6710,
       "civici_da_altri_comuni": 0
     },
     {
@@ -425,9 +425,9 @@
     },
     {
       "CODICE_ISTAT": "001117",
-      "civico_geocodificato": 727,
+      "civico_geocodificato": 732,
       "fuori_limite_comunale": 0,
-      "totale": 727,
+      "totale": 732,
       "civici_da_altri_comuni": 0
     },
     {
@@ -439,9 +439,9 @@
     },
     {
       "CODICE_ISTAT": "001120",
-      "civico_geocodificato": 7834,
+      "civico_geocodificato": 7837,
       "fuori_limite_comunale": 0,
-      "totale": 7834,
+      "totale": 7837,
       "civici_da_altri_comuni": 20
     },
     {
@@ -467,9 +467,9 @@
     },
     {
       "CODICE_ISTAT": "001127",
-      "civico_geocodificato": 3064,
-      "fuori_limite_comunale": 54,
-      "totale": 3118,
+      "civico_geocodificato": 3079,
+      "fuori_limite_comunale": 52,
+      "totale": 3131,
       "civici_da_altri_comuni": 1
     },
     {
@@ -859,9 +859,9 @@
     },
     {
       "CODICE_ISTAT": "001237",
-      "civico_geocodificato": 1486,
+      "civico_geocodificato": 1488,
       "fuori_limite_comunale": 0,
-      "totale": 1486,
+      "totale": 1488,
       "civici_da_altri_comuni": 0
     },
     {
@@ -1524,9 +1524,9 @@
     },
     {
       "CODICE_ISTAT": "003016",
-      "civico_geocodificato": 3522,
+      "civico_geocodificato": 3531,
       "fuori_limite_comunale": 0,
-      "totale": 3522,
+      "totale": 3531,
       "civici_da_altri_comuni": 6
     },
     {
@@ -1587,9 +1587,9 @@
     },
     {
       "CODICE_ISTAT": "003032",
-      "civico_geocodificato": 3253,
+      "civico_geocodificato": 3254,
       "fuori_limite_comunale": 0,
-      "totale": 3253,
+      "totale": 3254,
       "civici_da_altri_comuni": 0
     },
     {
@@ -1762,9 +1762,9 @@
     },
     {
       "CODICE_ISTAT": "003097",
-      "civico_geocodificato": 742,
+      "civico_geocodificato": 746,
       "fuori_limite_comunale": 0,
-      "totale": 742,
+      "totale": 746,
       "civici_da_altri_comuni": 0
     },
     {
@@ -1853,9 +1853,9 @@
     },
     {
       "CODICE_ISTAT": "003131",
-      "civico_geocodificato": 1464,
+      "civico_geocodificato": 1462,
       "fuori_limite_comunale": 0,
-      "totale": 1464,
+      "totale": 1462,
       "civici_da_altri_comuni": 0
     },
     {
@@ -2070,9 +2070,9 @@
     },
     {
       "CODICE_ISTAT": "004022",
-      "civico_geocodificato": 1832,
+      "civico_geocodificato": 1833,
       "fuori_limite_comunale": 0,
-      "totale": 1832,
+      "totale": 1833,
       "civici_da_altri_comuni": 0
     },
     {
@@ -2224,9 +2224,9 @@
     },
     {
       "CODICE_ISTAT": "004052",
-      "civico_geocodificato": 387,
+      "civico_geocodificato": 388,
       "fuori_limite_comunale": 0,
-      "totale": 387,
+      "totale": 388,
       "civici_da_altri_comuni": 1
     },
     {
@@ -2322,9 +2322,9 @@
     },
     {
       "CODICE_ISTAT": "004074",
-      "civico_geocodificato": 986,
+      "civico_geocodificato": 976,
       "fuori_limite_comunale": 0,
-      "totale": 986,
+      "totale": 976,
       "civici_da_altri_comuni": 0
     },
     {
@@ -2346,7 +2346,7 @@
       "civico_geocodificato": 10009,
       "fuori_limite_comunale": 0,
       "totale": 10009,
-      "civici_da_altri_comuni": 69
+      "civici_da_altri_comuni": 60
     },
     {
       "CODICE_ISTAT": "004079",
@@ -2441,9 +2441,9 @@
     },
     {
       "CODICE_ISTAT": "004092",
-      "civico_geocodificato": 1371,
+      "civico_geocodificato": 1380,
       "fuori_limite_comunale": 0,
-      "totale": 1371,
+      "totale": 1380,
       "civici_da_altri_comuni": 0
     },
     {
@@ -2511,9 +2511,9 @@
     },
     {
       "CODICE_ISTAT": "004108",
-      "civico_geocodificato": 1,
+      "civico_geocodificato": 4,
       "fuori_limite_comunale": 0,
-      "totale": 1,
+      "totale": 4,
       "civici_da_altri_comuni": 0
     },
     {
@@ -2658,8 +2658,8 @@
     },
     {
       "CODICE_ISTAT": "004136",
-      "civico_geocodificato": 320,
-      "fuori_limite_comunale": 9,
+      "civico_geocodificato": 329,
+      "fuori_limite_comunale": 0,
       "totale": 329,
       "civici_da_altri_comuni": 0
     },
@@ -2770,9 +2770,9 @@
     },
     {
       "CODICE_ISTAT": "004161",
-      "civico_geocodificato": 6,
+      "civico_geocodificato": 10,
       "fuori_limite_comunale": 0,
-      "totale": 6,
+      "totale": 10,
       "civici_da_altri_comuni": 0
     },
     {
@@ -3001,9 +3001,9 @@
     },
     {
       "CODICE_ISTAT": "004205",
-      "civico_geocodificato": 3424,
+      "civico_geocodificato": 3422,
       "fuori_limite_comunale": 0,
-      "totale": 3424,
+      "totale": 3422,
       "civici_da_altri_comuni": 1
     },
     {
@@ -3274,9 +3274,9 @@
     },
     {
       "CODICE_ISTAT": "005018",
-      "civico_geocodificato": 433,
+      "civico_geocodificato": 435,
       "fuori_limite_comunale": 0,
-      "totale": 433,
+      "totale": 435,
       "civici_da_altri_comuni": 0
     },
     {
@@ -3582,9 +3582,9 @@
     },
     {
       "CODICE_ISTAT": "005096",
-      "civico_geocodificato": 131,
+      "civico_geocodificato": 121,
       "fuori_limite_comunale": 0,
-      "totale": 131,
+      "totale": 121,
       "civici_da_altri_comuni": 0
     },
     {
@@ -3694,9 +3694,9 @@
     },
     {
       "CODICE_ISTAT": "006001",
-      "civico_geocodificato": 10323,
+      "civico_geocodificato": 10325,
       "fuori_limite_comunale": 0,
-      "totale": 10323,
+      "totale": 10325,
       "civici_da_altri_comuni": 7
     },
     {
@@ -4058,9 +4058,9 @@
     },
     {
       "CODICE_ISTAT": "006078",
-      "civico_geocodificato": 711,
+      "civico_geocodificato": 712,
       "fuori_limite_comunale": 0,
-      "totale": 711,
+      "totale": 712,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4205,9 +4205,9 @@
     },
     {
       "CODICE_ISTAT": "006114",
-      "civico_geocodificato": 8396,
+      "civico_geocodificato": 8398,
       "fuori_limite_comunale": 0,
-      "totale": 8396,
+      "totale": 8398,
       "civici_da_altri_comuni": 10
     },
     {
@@ -4464,9 +4464,9 @@
     },
     {
       "CODICE_ISTAT": "006170",
-      "civico_geocodificato": 622,
+      "civico_geocodificato": 623,
       "fuori_limite_comunale": 0,
-      "totale": 622,
+      "totale": 623,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4492,9 +4492,9 @@
     },
     {
       "CODICE_ISTAT": "006174",
-      "civico_geocodificato": 5832,
+      "civico_geocodificato": 5836,
       "fuori_limite_comunale": 0,
-      "totale": 5832,
+      "totale": 5836,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4569,9 +4569,9 @@
     },
     {
       "CODICE_ISTAT": "006191",
-      "civico_geocodificato": 1279,
+      "civico_geocodificato": 1278,
       "fuori_limite_comunale": 0,
-      "totale": 1279,
+      "totale": 1278,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4625,9 +4625,9 @@
     },
     {
       "CODICE_ISTAT": "007021",
-      "civico_geocodificato": 1731,
+      "civico_geocodificato": 1734,
       "fuori_limite_comunale": 0,
-      "totale": 1731,
+      "totale": 1734,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4635,6 +4635,13 @@
       "civico_geocodificato": 2691,
       "fuori_limite_comunale": 0,
       "totale": 2691,
+      "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "007026",
+      "civico_geocodificato": 77,
+      "fuori_limite_comunale": 2,
+      "totale": 79,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4688,9 +4695,9 @@
     },
     {
       "CODICE_ISTAT": "007054",
-      "civico_geocodificato": 2284,
+      "civico_geocodificato": 2285,
       "fuori_limite_comunale": 0,
-      "totale": 2284,
+      "totale": 2285,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4751,9 +4758,9 @@
     },
     {
       "CODICE_ISTAT": "008010",
-      "civico_geocodificato": 1909,
+      "civico_geocodificato": 1910,
       "fuori_limite_comunale": 0,
-      "totale": 1909,
+      "totale": 1910,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4772,9 +4779,9 @@
     },
     {
       "CODICE_ISTAT": "008016",
-      "civico_geocodificato": 2663,
+      "civico_geocodificato": 2666,
       "fuori_limite_comunale": 0,
-      "totale": 2663,
+      "totale": 2666,
       "civici_da_altri_comuni": 0
     },
     {
@@ -4835,9 +4842,9 @@
     },
     {
       "CODICE_ISTAT": "008031",
-      "civico_geocodificato": 20443,
+      "civico_geocodificato": 20587,
       "fuori_limite_comunale": 2,
-      "totale": 20445,
+      "totale": 20589,
       "civici_da_altri_comuni": 35
     },
     {
@@ -4989,9 +4996,9 @@
     },
     {
       "CODICE_ISTAT": "008058",
-      "civico_geocodificato": 1302,
+      "civico_geocodificato": 1196,
       "fuori_limite_comunale": 0,
-      "totale": 1302,
+      "totale": 1196,
       "civici_da_altri_comuni": 0
     },
     {
@@ -5290,9 +5297,9 @@
     },
     {
       "CODICE_ISTAT": "009056",
-      "civico_geocodificato": 14987,
+      "civico_geocodificato": 15000,
       "fuori_limite_comunale": 0,
-      "totale": 14987,
+      "totale": 15000,
       "civici_da_altri_comuni": 142
     },
     {
@@ -5458,9 +5465,9 @@
     },
     {
       "CODICE_ISTAT": "010025",
-      "civico_geocodificato": 133247,
+      "civico_geocodificato": 133250,
       "fuori_limite_comunale": 0,
-      "totale": 133247,
+      "totale": 133250,
       "civici_da_altri_comuni": 1
     },
     {
@@ -5500,9 +5507,9 @@
     },
     {
       "CODICE_ISTAT": "010033",
-      "civico_geocodificato": 1207,
+      "civico_geocodificato": 1209,
       "fuori_limite_comunale": 0,
-      "totale": 1207,
+      "totale": 1209,
       "civici_da_altri_comuni": 0
     },
     {
@@ -5528,9 +5535,9 @@
     },
     {
       "CODICE_ISTAT": "010046",
-      "civico_geocodificato": 14313,
+      "civico_geocodificato": 14642,
       "fuori_limite_comunale": 51,
-      "totale": 14364,
+      "totale": 14693,
       "civici_da_altri_comuni": 0
     },
     {
@@ -5612,9 +5619,9 @@
     },
     {
       "CODICE_ISTAT": "011001",
-      "civico_geocodificato": 3158,
+      "civico_geocodificato": 3159,
       "fuori_limite_comunale": 0,
-      "totale": 3158,
+      "totale": 3159,
       "civici_da_altri_comuni": 9
     },
     {
@@ -5955,9 +5962,9 @@
     },
     {
       "CODICE_ISTAT": "012052",
-      "civico_geocodificato": 211,
+      "civico_geocodificato": 258,
       "fuori_limite_comunale": 0,
-      "totale": 211,
+      "totale": 258,
       "civici_da_altri_comuni": 0
     },
     {
@@ -5969,9 +5976,9 @@
     },
     {
       "CODICE_ISTAT": "012055",
-      "civico_geocodificato": 686,
+      "civico_geocodificato": 689,
       "fuori_limite_comunale": 0,
-      "totale": 686,
+      "totale": 689,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6074,9 +6081,9 @@
     },
     {
       "CODICE_ISTAT": "012083",
-      "civico_geocodificato": 179,
+      "civico_geocodificato": 190,
       "fuori_limite_comunale": 0,
-      "totale": 179,
+      "totale": 190,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6249,9 +6256,9 @@
     },
     {
       "CODICE_ISTAT": "012125",
-      "civico_geocodificato": 2467,
+      "civico_geocodificato": 2469,
       "fuori_limite_comunale": 0,
-      "totale": 2467,
+      "totale": 2469,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6277,9 +6284,9 @@
     },
     {
       "CODICE_ISTAT": "012134",
-      "civico_geocodificato": 2208,
+      "civico_geocodificato": 2127,
       "fuori_limite_comunale": 0,
-      "totale": 2208,
+      "totale": 2127,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6347,9 +6354,9 @@
     },
     {
       "CODICE_ISTAT": "013007",
-      "civico_geocodificato": 2049,
+      "civico_geocodificato": 2055,
       "fuori_limite_comunale": 0,
-      "totale": 2049,
+      "totale": 2055,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6361,9 +6368,9 @@
     },
     {
       "CODICE_ISTAT": "013010",
-      "civico_geocodificato": 1692,
+      "civico_geocodificato": 1686,
       "fuori_limite_comunale": 1,
-      "totale": 1693,
+      "totale": 1687,
       "civici_da_altri_comuni": 3
     },
     {
@@ -6585,9 +6592,9 @@
     },
     {
       "CODICE_ISTAT": "013095",
-      "civico_geocodificato": 4626,
+      "civico_geocodificato": 4649,
       "fuori_limite_comunale": 0,
-      "totale": 4626,
+      "totale": 4649,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6599,9 +6606,9 @@
     },
     {
       "CODICE_ISTAT": "013101",
-      "civico_geocodificato": 923,
+      "civico_geocodificato": 924,
       "fuori_limite_comunale": 0,
-      "totale": 923,
+      "totale": 924,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6753,9 +6760,9 @@
     },
     {
       "CODICE_ISTAT": "013160",
-      "civico_geocodificato": 495,
+      "civico_geocodificato": 500,
       "fuori_limite_comunale": 0,
-      "totale": 495,
+      "totale": 500,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6816,9 +6823,9 @@
     },
     {
       "CODICE_ISTAT": "013189",
-      "civico_geocodificato": 1918,
+      "civico_geocodificato": 1920,
       "fuori_limite_comunale": 0,
-      "totale": 1918,
+      "totale": 1920,
       "civici_da_altri_comuni": 0
     },
     {
@@ -6935,9 +6942,9 @@
     },
     {
       "CODICE_ISTAT": "013239",
-      "civico_geocodificato": 1438,
+      "civico_geocodificato": 1440,
       "fuori_limite_comunale": 0,
-      "totale": 1438,
+      "totale": 1440,
       "civici_da_altri_comuni": 9
     },
     {
@@ -6984,9 +6991,9 @@
     },
     {
       "CODICE_ISTAT": "013254",
-      "civico_geocodificato": 3066,
+      "civico_geocodificato": 3067,
       "fuori_limite_comunale": 0,
-      "totale": 3066,
+      "totale": 3067,
       "civici_da_altri_comuni": 1
     },
     {
@@ -7113,7 +7120,7 @@
       "civico_geocodificato": 1257,
       "fuori_limite_comunale": 1,
       "totale": 1258,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "014023",
@@ -7229,9 +7236,9 @@
     },
     {
       "CODICE_ISTAT": "014045",
-      "civico_geocodificato": 5499,
-      "fuori_limite_comunale": 2,
-      "totale": 5501,
+      "civico_geocodificato": 5504,
+      "fuori_limite_comunale": 0,
+      "totale": 5504,
       "civici_da_altri_comuni": 1
     },
     {
@@ -7271,9 +7278,9 @@
     },
     {
       "CODICE_ISTAT": "014061",
-      "civico_geocodificato": 3624,
+      "civico_geocodificato": 3625,
       "fuori_limite_comunale": 967,
-      "totale": 4591,
+      "totale": 4592,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7320,9 +7327,9 @@
     },
     {
       "CODICE_ISTAT": "014069",
-      "civico_geocodificato": 1155,
+      "civico_geocodificato": 1157,
       "fuori_limite_comunale": 0,
-      "totale": 1155,
+      "totale": 1157,
       "civici_da_altri_comuni": 2
     },
     {
@@ -7334,9 +7341,9 @@
     },
     {
       "CODICE_ISTAT": "014074",
-      "civico_geocodificato": 862,
+      "civico_geocodificato": 864,
       "fuori_limite_comunale": 0,
-      "totale": 862,
+      "totale": 864,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7404,9 +7411,9 @@
     },
     {
       "CODICE_ISTAT": "015027",
-      "civico_geocodificato": 26,
+      "civico_geocodificato": 27,
       "fuori_limite_comunale": 0,
-      "totale": 26,
+      "totale": 27,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7516,9 +7523,9 @@
     },
     {
       "CODICE_ISTAT": "015081",
-      "civico_geocodificato": 7638,
+      "civico_geocodificato": 7644,
       "fuori_limite_comunale": 0,
-      "totale": 7638,
+      "totale": 7644,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7621,9 +7628,9 @@
     },
     {
       "CODICE_ISTAT": "015122",
-      "civico_geocodificato": 774,
+      "civico_geocodificato": 776,
       "fuori_limite_comunale": 0,
-      "totale": 774,
+      "totale": 776,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7684,10 +7691,10 @@
     },
     {
       "CODICE_ISTAT": "015146",
-      "civico_geocodificato": 66410,
+      "civico_geocodificato": 66461,
       "fuori_limite_comunale": 0,
-      "totale": 66410,
-      "civici_da_altri_comuni": 7
+      "totale": 66461,
+      "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "015151",
@@ -7824,9 +7831,9 @@
     },
     {
       "CODICE_ISTAT": "015200",
-      "civico_geocodificato": 2188,
+      "civico_geocodificato": 2189,
       "fuori_limite_comunale": 0,
-      "totale": 2188,
+      "totale": 2189,
       "civici_da_altri_comuni": 1
     },
     {
@@ -7845,9 +7852,9 @@
     },
     {
       "CODICE_ISTAT": "015205",
-      "civico_geocodificato": 3742,
-      "fuori_limite_comunale": 0,
-      "totale": 3742,
+      "civico_geocodificato": 3763,
+      "fuori_limite_comunale": 1,
+      "totale": 3764,
       "civici_da_altri_comuni": 0
     },
     {
@@ -7873,9 +7880,9 @@
     },
     {
       "CODICE_ISTAT": "015220",
-      "civico_geocodificato": 2423,
+      "civico_geocodificato": 2429,
       "fuori_limite_comunale": 0,
-      "totale": 2423,
+      "totale": 2429,
       "civici_da_altri_comuni": 2
     },
     {
@@ -8034,9 +8041,9 @@
     },
     {
       "CODICE_ISTAT": "016024",
-      "civico_geocodificato": 21799,
+      "civico_geocodificato": 21800,
       "fuori_limite_comunale": 0,
-      "totale": 21799,
+      "totale": 21800,
       "civici_da_altri_comuni": 1
     },
     {
@@ -8363,9 +8370,9 @@
     },
     {
       "CODICE_ISTAT": "016105",
-      "civico_geocodificato": 1073,
+      "civico_geocodificato": 1075,
       "fuori_limite_comunale": 0,
-      "totale": 1073,
+      "totale": 1075,
       "civici_da_altri_comuni": 0
     },
     {
@@ -8450,7 +8457,7 @@
       "civico_geocodificato": 3588,
       "fuori_limite_comunale": 0,
       "totale": 3588,
-      "civici_da_altri_comuni": 20
+      "civici_da_altri_comuni": 18
     },
     {
       "CODICE_ISTAT": "016134",
@@ -8475,16 +8482,16 @@
     },
     {
       "CODICE_ISTAT": "016141",
-      "civico_geocodificato": 1783,
-      "fuori_limite_comunale": 20,
-      "totale": 1803,
+      "civico_geocodificato": 1728,
+      "fuori_limite_comunale": 18,
+      "totale": 1746,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "016142",
-      "civico_geocodificato": 1501,
+      "civico_geocodificato": 1592,
       "fuori_limite_comunale": 0,
-      "totale": 1501,
+      "totale": 1592,
       "civici_da_altri_comuni": 12
     },
     {
@@ -8517,9 +8524,9 @@
     },
     {
       "CODICE_ISTAT": "016147",
-      "civico_geocodificato": 311,
+      "civico_geocodificato": 313,
       "fuori_limite_comunale": 0,
-      "totale": 311,
+      "totale": 313,
       "civici_da_altri_comuni": 0
     },
     {
@@ -8643,9 +8650,16 @@
     },
     {
       "CODICE_ISTAT": "016179",
-      "civico_geocodificato": 780,
+      "civico_geocodificato": 781,
       "fuori_limite_comunale": 0,
-      "totale": 780,
+      "totale": 781,
+      "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "016183",
+      "civico_geocodificato": 2,
+      "fuori_limite_comunale": 0,
+      "totale": 2,
       "civici_da_altri_comuni": 0
     },
     {
@@ -8748,9 +8762,9 @@
     },
     {
       "CODICE_ISTAT": "016203",
-      "civico_geocodificato": 1308,
+      "civico_geocodificato": 1310,
       "fuori_limite_comunale": 0,
-      "totale": 1308,
+      "totale": 1310,
       "civici_da_altri_comuni": 0
     },
     {
@@ -8783,9 +8797,9 @@
     },
     {
       "CODICE_ISTAT": "016214",
-      "civico_geocodificato": 1436,
+      "civico_geocodificato": 1440,
       "fuori_limite_comunale": 0,
-      "totale": 1436,
+      "totale": 1440,
       "civici_da_altri_comuni": 0
     },
     {
@@ -8797,9 +8811,9 @@
     },
     {
       "CODICE_ISTAT": "016219",
-      "civico_geocodificato": 10507,
+      "civico_geocodificato": 10509,
       "fuori_limite_comunale": 0,
-      "totale": 10507,
+      "totale": 10509,
       "civici_da_altri_comuni": 2
     },
     {
@@ -9042,9 +9056,9 @@
     },
     {
       "CODICE_ISTAT": "017021",
-      "civico_geocodificato": 3590,
+      "civico_geocodificato": 3591,
       "fuori_limite_comunale": 0,
-      "totale": 3590,
+      "totale": 3591,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9084,9 +9098,9 @@
     },
     {
       "CODICE_ISTAT": "017029",
-      "civico_geocodificato": 49813,
+      "civico_geocodificato": 49811,
       "fuori_limite_comunale": 0,
-      "totale": 49813,
+      "totale": 49811,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9147,9 +9161,9 @@
     },
     {
       "CODICE_ISTAT": "017043",
-      "civico_geocodificato": 4686,
+      "civico_geocodificato": 4700,
       "fuori_limite_comunale": 0,
-      "totale": 4686,
+      "totale": 4700,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9182,9 +9196,9 @@
     },
     {
       "CODICE_ISTAT": "017048",
-      "civico_geocodificato": 1943,
+      "civico_geocodificato": 1944,
       "fuori_limite_comunale": 0,
-      "totale": 1943,
+      "totale": 1944,
       "civici_da_altri_comuni": 3
     },
     {
@@ -9203,9 +9217,9 @@
     },
     {
       "CODICE_ISTAT": "017052",
-      "civico_geocodificato": 8858,
+      "civico_geocodificato": 8852,
       "fuori_limite_comunale": 0,
-      "totale": 8858,
+      "totale": 8852,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9357,9 +9371,9 @@
     },
     {
       "CODICE_ISTAT": "017081",
-      "civico_geocodificato": 6097,
+      "civico_geocodificato": 6105,
       "fuori_limite_comunale": 3,
-      "totale": 6100,
+      "totale": 6108,
       "civici_da_altri_comuni": 2
     },
     {
@@ -9497,23 +9511,23 @@
     },
     {
       "CODICE_ISTAT": "017112",
-      "civico_geocodificato": 18,
+      "civico_geocodificato": 33,
       "fuori_limite_comunale": 0,
-      "totale": 18,
+      "totale": 33,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "017113",
-      "civico_geocodificato": 13001,
+      "civico_geocodificato": 12976,
       "fuori_limite_comunale": 0,
-      "totale": 13001,
+      "totale": 12976,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "017114",
-      "civico_geocodificato": 1884,
+      "civico_geocodificato": 1887,
       "fuori_limite_comunale": 0,
-      "totale": 1884,
+      "totale": 1887,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9609,9 +9623,9 @@
     },
     {
       "CODICE_ISTAT": "017128",
-      "civico_geocodificato": 1016,
+      "civico_geocodificato": 1019,
       "fuori_limite_comunale": 0,
-      "totale": 1016,
+      "totale": 1019,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9654,7 +9668,7 @@
       "civico_geocodificato": 3996,
       "fuori_limite_comunale": 10,
       "totale": 4006,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "017138",
@@ -9791,9 +9805,9 @@
     },
     {
       "CODICE_ISTAT": "017163",
-      "civico_geocodificato": 3143,
-      "fuori_limite_comunale": 0,
-      "totale": 3143,
+      "civico_geocodificato": 3392,
+      "fuori_limite_comunale": 7,
+      "totale": 3399,
       "civici_da_altri_comuni": 0
     },
     {
@@ -9889,9 +9903,9 @@
     },
     {
       "CODICE_ISTAT": "017182",
-      "civico_geocodificato": 947,
+      "civico_geocodificato": 959,
       "fuori_limite_comunale": 0,
-      "totale": 947,
+      "totale": 959,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10107,8 +10121,8 @@
     {
       "CODICE_ISTAT": "018024",
       "civico_geocodificato": 5086,
-      "fuori_limite_comunale": 0,
-      "totale": 5086,
+      "fuori_limite_comunale": 1,
+      "totale": 5087,
       "civici_da_altri_comuni": 332
     },
     {
@@ -10162,9 +10176,9 @@
     },
     {
       "CODICE_ISTAT": "018035",
-      "civico_geocodificato": 208,
+      "civico_geocodificato": 288,
       "fuori_limite_comunale": 0,
-      "totale": 208,
+      "totale": 288,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10211,9 +10225,9 @@
     },
     {
       "CODICE_ISTAT": "018050",
-      "civico_geocodificato": 2799,
+      "civico_geocodificato": 2798,
       "fuori_limite_comunale": 0,
-      "totale": 2799,
+      "totale": 2798,
       "civici_da_altri_comuni": 1
     },
     {
@@ -10421,9 +10435,9 @@
     },
     {
       "CODICE_ISTAT": "018102",
-      "civico_geocodificato": 156,
+      "civico_geocodificato": 230,
       "fuori_limite_comunale": 0,
-      "totale": 156,
+      "totale": 230,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10533,9 +10547,9 @@
     },
     {
       "CODICE_ISTAT": "018123",
-      "civico_geocodificato": 5105,
+      "civico_geocodificato": 5120,
       "fuori_limite_comunale": 7,
-      "totale": 5112,
+      "totale": 5127,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10715,9 +10729,9 @@
     },
     {
       "CODICE_ISTAT": "018171",
-      "civico_geocodificato": 2889,
+      "civico_geocodificato": 2894,
       "fuori_limite_comunale": 0,
-      "totale": 2889,
+      "totale": 2894,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10757,9 +10771,9 @@
     },
     {
       "CODICE_ISTAT": "018179",
-      "civico_geocodificato": 801,
+      "civico_geocodificato": 802,
       "fuori_limite_comunale": 0,
-      "totale": 801,
+      "totale": 802,
       "civici_da_altri_comuni": 1
     },
     {
@@ -10897,9 +10911,9 @@
     },
     {
       "CODICE_ISTAT": "019017",
-      "civico_geocodificato": 806,
+      "civico_geocodificato": 846,
       "fuori_limite_comunale": 0,
-      "totale": 806,
+      "totale": 846,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10918,9 +10932,9 @@
     },
     {
       "CODICE_ISTAT": "019021",
-      "civico_geocodificato": 7358,
+      "civico_geocodificato": 7363,
       "fuori_limite_comunale": 0,
-      "totale": 7358,
+      "totale": 7363,
       "civici_da_altri_comuni": 0
     },
     {
@@ -10988,16 +11002,16 @@
     },
     {
       "CODICE_ISTAT": "019035",
-      "civico_geocodificato": 13115,
+      "civico_geocodificato": 14263,
       "fuori_limite_comunale": 0,
-      "totale": 13115,
+      "totale": 14263,
       "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "019036",
-      "civico_geocodificato": 26139,
+      "civico_geocodificato": 26152,
       "fuori_limite_comunale": 0,
-      "totale": 26139,
+      "totale": 26152,
       "civici_da_altri_comuni": 13
     },
     {
@@ -11366,9 +11380,9 @@
     },
     {
       "CODICE_ISTAT": "019114",
-      "civico_geocodificato": 513,
+      "civico_geocodificato": 507,
       "fuori_limite_comunale": 0,
-      "totale": 513,
+      "totale": 507,
       "civici_da_altri_comuni": 0
     },
     {
@@ -11443,9 +11457,9 @@
     },
     {
       "CODICE_ISTAT": "020015",
-      "civico_geocodificato": 7841,
+      "civico_geocodificato": 7874,
       "fuori_limite_comunale": 0,
-      "totale": 7841,
+      "totale": 7874,
       "civici_da_altri_comuni": 0
     },
     {
@@ -11457,16 +11471,16 @@
     },
     {
       "CODICE_ISTAT": "020017",
-      "civico_geocodificato": 8678,
+      "civico_geocodificato": 8679,
       "fuori_limite_comunale": 0,
-      "totale": 8678,
+      "totale": 8679,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "020018",
-      "civico_geocodificato": 2353,
+      "civico_geocodificato": 2354,
       "fuori_limite_comunale": 28,
-      "totale": 2381,
+      "totale": 2382,
       "civici_da_altri_comuni": 0
     },
     {
@@ -11492,9 +11506,9 @@
     },
     {
       "CODICE_ISTAT": "020022",
-      "civico_geocodificato": 2700,
+      "civico_geocodificato": 2701,
       "fuori_limite_comunale": 0,
-      "totale": 2700,
+      "totale": 2701,
       "civici_da_altri_comuni": 0
     },
     {
@@ -11527,9 +11541,9 @@
     },
     {
       "CODICE_ISTAT": "020030",
-      "civico_geocodificato": 250,
+      "civico_geocodificato": 267,
       "fuori_limite_comunale": 0,
-      "totale": 250,
+      "totale": 267,
       "civici_da_altri_comuni": 1
     },
     {
@@ -11695,9 +11709,9 @@
     },
     {
       "CODICE_ISTAT": "020065",
-      "civico_geocodificato": 8491,
+      "civico_geocodificato": 8510,
       "fuori_limite_comunale": 0,
-      "totale": 8491,
+      "totale": 8510,
       "civici_da_altri_comuni": 3
     },
     {
@@ -11779,9 +11793,9 @@
     },
     {
       "CODICE_ISTAT": "021008",
-      "civico_geocodificato": 11943,
+      "civico_geocodificato": 11947,
       "fuori_limite_comunale": 0,
-      "totale": 11943,
+      "totale": 11947,
       "civici_da_altri_comuni": 0
     },
     {
@@ -11954,9 +11968,9 @@
     },
     {
       "CODICE_ISTAT": "021040",
-      "civico_geocodificato": 2702,
+      "civico_geocodificato": 2703,
       "fuori_limite_comunale": 0,
-      "totale": 2702,
+      "totale": 2703,
       "civici_da_altri_comuni": 0
     },
     {
@@ -12521,9 +12535,9 @@
     },
     {
       "CODICE_ISTAT": "022039",
-      "civico_geocodificato": 1886,
+      "civico_geocodificato": 1887,
       "fuori_limite_comunale": 0,
-      "totale": 1886,
+      "totale": 1887,
       "civici_da_altri_comuni": 0
     },
     {
@@ -12780,9 +12794,9 @@
     },
     {
       "CODICE_ISTAT": "022162",
-      "civico_geocodificato": 596,
+      "civico_geocodificato": 598,
       "fuori_limite_comunale": 0,
-      "totale": 596,
+      "totale": 598,
       "civici_da_altri_comuni": 0
     },
     {
@@ -12829,9 +12843,9 @@
     },
     {
       "CODICE_ISTAT": "022188",
-      "civico_geocodificato": 1288,
+      "civico_geocodificato": 1289,
       "fuori_limite_comunale": 0,
-      "totale": 1288,
+      "totale": 1289,
       "civici_da_altri_comuni": 0
     },
     {
@@ -12850,9 +12864,9 @@
     },
     {
       "CODICE_ISTAT": "022205",
-      "civico_geocodificato": 26375,
+      "civico_geocodificato": 26380,
       "fuori_limite_comunale": 0,
-      "totale": 26375,
+      "totale": 26380,
       "civici_da_altri_comuni": 0
     },
     {
@@ -12899,9 +12913,9 @@
     },
     {
       "CODICE_ISTAT": "022246",
-      "civico_geocodificato": 1215,
+      "civico_geocodificato": 1218,
       "fuori_limite_comunale": 0,
-      "totale": 1215,
+      "totale": 1218,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13000,7 +13014,7 @@
       "civico_geocodificato": 2039,
       "fuori_limite_comunale": 3,
       "totale": 2042,
-      "civici_da_altri_comuni": 17
+      "civici_da_altri_comuni": 5
     },
     {
       "CODICE_ISTAT": "023020",
@@ -13021,7 +13035,7 @@
       "civico_geocodificato": 6338,
       "fuori_limite_comunale": 10,
       "totale": 6348,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "023023",
@@ -13042,7 +13056,7 @@
       "civico_geocodificato": 453,
       "fuori_limite_comunale": 0,
       "totale": 453,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "023027",
@@ -13053,9 +13067,9 @@
     },
     {
       "CODICE_ISTAT": "023028",
-      "civico_geocodificato": 3656,
-      "fuori_limite_comunale": 39,
-      "totale": 3695,
+      "civico_geocodificato": 3691,
+      "fuori_limite_comunale": 0,
+      "totale": 3691,
       "civici_da_altri_comuni": 2
     },
     {
@@ -13119,7 +13133,7 @@
       "civico_geocodificato": 1473,
       "fuori_limite_comunale": 22,
       "totale": 1495,
-      "civici_da_altri_comuni": 46
+      "civici_da_altri_comuni": 45
     },
     {
       "CODICE_ISTAT": "023042",
@@ -13137,9 +13151,9 @@
     },
     {
       "CODICE_ISTAT": "023044",
-      "civico_geocodificato": 11059,
+      "civico_geocodificato": 11064,
       "fuori_limite_comunale": 0,
-      "totale": 11059,
+      "totale": 11064,
       "civici_da_altri_comuni": 84
     },
     {
@@ -13154,7 +13168,7 @@
       "civico_geocodificato": 1056,
       "fuori_limite_comunale": 0,
       "totale": 1056,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "023048",
@@ -13182,7 +13196,7 @@
       "civico_geocodificato": 1962,
       "fuori_limite_comunale": 10,
       "totale": 1972,
-      "civici_da_altri_comuni": 6
+      "civici_da_altri_comuni": 5
     },
     {
       "CODICE_ISTAT": "023059",
@@ -13199,6 +13213,13 @@
       "civici_da_altri_comuni": 2
     },
     {
+      "CODICE_ISTAT": "023066",
+      "civico_geocodificato": 2,
+      "fuori_limite_comunale": 0,
+      "totale": 2,
+      "civici_da_altri_comuni": 0
+    },
+    {
       "CODICE_ISTAT": "023068",
       "civico_geocodificato": 1492,
       "fuori_limite_comunale": 21,
@@ -13210,12 +13231,12 @@
       "civico_geocodificato": 4,
       "fuori_limite_comunale": 0,
       "totale": 4,
-      "civici_da_altri_comuni": 43
+      "civici_da_altri_comuni": 35
     },
     {
       "CODICE_ISTAT": "023072",
-      "civico_geocodificato": 4300,
-      "fuori_limite_comunale": 8,
+      "civico_geocodificato": 4308,
+      "fuori_limite_comunale": 0,
       "totale": 4308,
       "civici_da_altri_comuni": 2
     },
@@ -13228,9 +13249,9 @@
     },
     {
       "CODICE_ISTAT": "023074",
-      "civico_geocodificato": 542,
-      "fuori_limite_comunale": 19,
-      "totale": 561,
+      "civico_geocodificato": 559,
+      "fuori_limite_comunale": 0,
+      "totale": 559,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13238,7 +13259,7 @@
       "civico_geocodificato": 4251,
       "fuori_limite_comunale": 8,
       "totale": 4259,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 3
     },
     {
       "CODICE_ISTAT": "023078",
@@ -13252,7 +13273,7 @@
       "civico_geocodificato": 2484,
       "fuori_limite_comunale": 0,
       "totale": 2484,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "023082",
@@ -13263,10 +13284,10 @@
     },
     {
       "CODICE_ISTAT": "023083",
-      "civico_geocodificato": 6400,
+      "civico_geocodificato": 6410,
       "fuori_limite_comunale": 3,
-      "totale": 6403,
-      "civici_da_altri_comuni": 74
+      "totale": 6413,
+      "civici_da_altri_comuni": 73
     },
     {
       "CODICE_ISTAT": "023086",
@@ -13291,9 +13312,9 @@
     },
     {
       "CODICE_ISTAT": "023089",
-      "civico_geocodificato": 7216,
+      "civico_geocodificato": 7229,
       "fuori_limite_comunale": 0,
-      "totale": 7216,
+      "totale": 7229,
       "civici_da_altri_comuni": 3
     },
     {
@@ -13301,14 +13322,14 @@
       "civico_geocodificato": 1,
       "fuori_limite_comunale": 0,
       "totale": 1,
-      "civici_da_altri_comuni": 10
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "023091",
-      "civico_geocodificato": 52986,
+      "civico_geocodificato": 52981,
       "fuori_limite_comunale": 0,
-      "totale": 52986,
-      "civici_da_altri_comuni": 114
+      "totale": 52981,
+      "civici_da_altri_comuni": 111
     },
     {
       "CODICE_ISTAT": "023094",
@@ -13354,9 +13375,9 @@
     },
     {
       "CODICE_ISTAT": "024009",
-      "civico_geocodificato": 4227,
+      "civico_geocodificato": 4230,
       "fuori_limite_comunale": 0,
-      "totale": 4227,
+      "totale": 4230,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13389,9 +13410,9 @@
     },
     {
       "CODICE_ISTAT": "024015",
-      "civico_geocodificato": 4520,
+      "civico_geocodificato": 4521,
       "fuori_limite_comunale": 0,
-      "totale": 4520,
+      "totale": 4521,
       "civici_da_altri_comuni": 1
     },
     {
@@ -13434,20 +13455,20 @@
       "civico_geocodificato": 2020,
       "fuori_limite_comunale": 0,
       "totale": 2020,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "024025",
-      "civico_geocodificato": 1985,
+      "civico_geocodificato": 1986,
       "fuori_limite_comunale": 0,
-      "totale": 1985,
+      "totale": 1986,
       "civici_da_altri_comuni": 4
     },
     {
       "CODICE_ISTAT": "024026",
-      "civico_geocodificato": 5508,
-      "fuori_limite_comunale": 54,
-      "totale": 5562,
+      "civico_geocodificato": 5522,
+      "fuori_limite_comunale": 55,
+      "totale": 5577,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13564,9 +13585,9 @@
     },
     {
       "CODICE_ISTAT": "024061",
-      "civico_geocodificato": 10710,
+      "civico_geocodificato": 10741,
       "fuori_limite_comunale": 0,
-      "totale": 10710,
+      "totale": 10741,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13606,16 +13627,16 @@
     },
     {
       "CODICE_ISTAT": "024070",
-      "civico_geocodificato": 3432,
+      "civico_geocodificato": 3435,
       "fuori_limite_comunale": 0,
-      "totale": 3432,
+      "totale": 3435,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "024073",
-      "civico_geocodificato": 2327,
+      "civico_geocodificato": 2328,
       "fuori_limite_comunale": 17,
-      "totale": 2344,
+      "totale": 2345,
       "civici_da_altri_comuni": 1
     },
     {
@@ -13637,7 +13658,7 @@
       "civico_geocodificato": 2298,
       "fuori_limite_comunale": 0,
       "totale": 2298,
-      "civici_da_altri_comuni": 8
+      "civici_da_altri_comuni": 10
     },
     {
       "CODICE_ISTAT": "024080",
@@ -13648,9 +13669,9 @@
     },
     {
       "CODICE_ISTAT": "024081",
-      "civico_geocodificato": 1888,
+      "civico_geocodificato": 1891,
       "fuori_limite_comunale": 0,
-      "totale": 1888,
+      "totale": 1891,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13669,9 +13690,9 @@
     },
     {
       "CODICE_ISTAT": "024084",
-      "civico_geocodificato": 5246,
+      "civico_geocodificato": 5247,
       "fuori_limite_comunale": 2,
-      "totale": 5248,
+      "totale": 5249,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13683,9 +13704,9 @@
     },
     {
       "CODICE_ISTAT": "024087",
-      "civico_geocodificato": 10251,
+      "civico_geocodificato": 10254,
       "fuori_limite_comunale": 0,
-      "totale": 10251,
+      "totale": 10254,
       "civici_da_altri_comuni": 2
     },
     {
@@ -13697,16 +13718,16 @@
     },
     {
       "CODICE_ISTAT": "024094",
-      "civico_geocodificato": 871,
+      "civico_geocodificato": 872,
       "fuori_limite_comunale": 0,
-      "totale": 871,
+      "totale": 872,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "024095",
-      "civico_geocodificato": 3122,
+      "civico_geocodificato": 3138,
       "fuori_limite_comunale": 0,
-      "totale": 3122,
+      "totale": 3138,
       "civici_da_altri_comuni": 1
     },
     {
@@ -13749,7 +13770,7 @@
       "civico_geocodificato": 1503,
       "fuori_limite_comunale": 81,
       "totale": 1584,
-      "civici_da_altri_comuni": 11
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "024102",
@@ -13760,22 +13781,22 @@
     },
     {
       "CODICE_ISTAT": "024104",
-      "civico_geocodificato": 5782,
+      "civico_geocodificato": 5766,
       "fuori_limite_comunale": 3,
-      "totale": 5785,
+      "totale": 5769,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "024105",
-      "civico_geocodificato": 14454,
+      "civico_geocodificato": 14026,
       "fuori_limite_comunale": 0,
-      "totale": 14454,
-      "civici_da_altri_comuni": 2
+      "totale": 14026,
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "024106",
-      "civico_geocodificato": 1482,
-      "fuori_limite_comunale": 11,
+      "civico_geocodificato": 1493,
+      "fuori_limite_comunale": 0,
       "totale": 1493,
       "civici_da_altri_comuni": 0
     },
@@ -13823,9 +13844,9 @@
     },
     {
       "CODICE_ISTAT": "024115",
-      "civico_geocodificato": 1825,
-      "fuori_limite_comunale": 13,
-      "totale": 1838,
+      "civico_geocodificato": 1839,
+      "fuori_limite_comunale": 0,
+      "totale": 1839,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13858,9 +13879,9 @@
     },
     {
       "CODICE_ISTAT": "024122",
-      "civico_geocodificato": 3197,
-      "fuori_limite_comunale": 2,
-      "totale": 3199,
+      "civico_geocodificato": 3208,
+      "fuori_limite_comunale": 1,
+      "totale": 3209,
       "civici_da_altri_comuni": 0
     },
     {
@@ -13868,7 +13889,7 @@
       "civico_geocodificato": 313,
       "fuori_limite_comunale": 0,
       "totale": 313,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "024124",
@@ -13907,23 +13928,23 @@
     },
     {
       "CODICE_ISTAT": "025003",
-      "civico_geocodificato": 1324,
+      "civico_geocodificato": 1342,
       "fuori_limite_comunale": 0,
-      "totale": 1324,
+      "totale": 1342,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "025005",
-      "civico_geocodificato": 1976,
+      "civico_geocodificato": 1977,
       "fuori_limite_comunale": 0,
-      "totale": 1976,
+      "totale": 1977,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "025006",
-      "civico_geocodificato": 14732,
+      "civico_geocodificato": 14737,
       "fuori_limite_comunale": 0,
-      "totale": 14732,
+      "totale": 14737,
       "civici_da_altri_comuni": 1
     },
     {
@@ -13998,9 +14019,9 @@
     },
     {
       "CODICE_ISTAT": "025021",
-      "civico_geocodificato": 9211,
+      "civico_geocodificato": 9212,
       "fuori_limite_comunale": 26,
-      "totale": 9237,
+      "totale": 9238,
       "civici_da_altri_comuni": 11
     },
     {
@@ -14152,9 +14173,9 @@
     },
     {
       "CODICE_ISTAT": "025072",
-      "civico_geocodificato": 5116,
+      "civico_geocodificato": 5114,
       "fuori_limite_comunale": 0,
-      "totale": 5116,
+      "totale": 5114,
       "civici_da_altri_comuni": 2
     },
     {
@@ -14236,9 +14257,9 @@
     },
     {
       "CODICE_ISTAT": "026010",
-      "civico_geocodificato": 3939,
+      "civico_geocodificato": 3941,
       "fuori_limite_comunale": 0,
-      "totale": 3939,
+      "totale": 3941,
       "civici_da_altri_comuni": 8
     },
     {
@@ -14250,9 +14271,9 @@
     },
     {
       "CODICE_ISTAT": "026013",
-      "civico_geocodificato": 2996,
+      "civico_geocodificato": 2997,
       "fuori_limite_comunale": 0,
-      "totale": 2996,
+      "totale": 2997,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14306,9 +14327,9 @@
     },
     {
       "CODICE_ISTAT": "026023",
-      "civico_geocodificato": 4230,
+      "civico_geocodificato": 4229,
       "fuori_limite_comunale": 9,
-      "totale": 4239,
+      "totale": 4238,
       "civici_da_altri_comuni": 3
     },
     {
@@ -14390,9 +14411,9 @@
     },
     {
       "CODICE_ISTAT": "026037",
-      "civico_geocodificato": 1943,
+      "civico_geocodificato": 1947,
       "fuori_limite_comunale": 0,
-      "totale": 1943,
+      "totale": 1947,
       "civici_da_altri_comuni": 1
     },
     {
@@ -14446,9 +14467,9 @@
     },
     {
       "CODICE_ISTAT": "026047",
-      "civico_geocodificato": 2229,
+      "civico_geocodificato": 2225,
       "fuori_limite_comunale": 0,
-      "totale": 2229,
+      "totale": 2225,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14488,16 +14509,16 @@
     },
     {
       "CODICE_ISTAT": "026055",
-      "civico_geocodificato": 7845,
+      "civico_geocodificato": 7857,
       "fuori_limite_comunale": 0,
-      "totale": 7845,
+      "totale": 7857,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "026057",
-      "civico_geocodificato": 4967,
+      "civico_geocodificato": 4968,
       "fuori_limite_comunale": 0,
-      "totale": 4967,
+      "totale": 4968,
       "civici_da_altri_comuni": 1
     },
     {
@@ -14530,9 +14551,9 @@
     },
     {
       "CODICE_ISTAT": "026063",
-      "civico_geocodificato": 5672,
+      "civico_geocodificato": 5689,
       "fuori_limite_comunale": 0,
-      "totale": 5672,
+      "totale": 5689,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14558,16 +14579,16 @@
     },
     {
       "CODICE_ISTAT": "026067",
-      "civico_geocodificato": 1532,
+      "civico_geocodificato": 1529,
       "fuori_limite_comunale": 0,
-      "totale": 1532,
+      "totale": 1529,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "026068",
-      "civico_geocodificato": 4536,
+      "civico_geocodificato": 4537,
       "fuori_limite_comunale": 0,
-      "totale": 4536,
+      "totale": 4537,
       "civici_da_altri_comuni": 14
     },
     {
@@ -14586,9 +14607,9 @@
     },
     {
       "CODICE_ISTAT": "026072",
-      "civico_geocodificato": 2953,
-      "fuori_limite_comunale": 0,
-      "totale": 2953,
+      "civico_geocodificato": 2989,
+      "fuori_limite_comunale": 1,
+      "totale": 2990,
       "civici_da_altri_comuni": 4
     },
     {
@@ -14617,7 +14638,7 @@
       "civico_geocodificato": 5079,
       "fuori_limite_comunale": 0,
       "totale": 5079,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "026077",
@@ -14740,9 +14761,9 @@
     },
     {
       "CODICE_ISTAT": "027003",
-      "civico_geocodificato": 4689,
-      "fuori_limite_comunale": 34,
-      "totale": 4723,
+      "civico_geocodificato": 4721,
+      "fuori_limite_comunale": 0,
+      "totale": 4721,
       "civici_da_altri_comuni": 12
     },
     {
@@ -14750,13 +14771,13 @@
       "civico_geocodificato": 4680,
       "fuori_limite_comunale": 51,
       "totale": 4731,
-      "civici_da_altri_comuni": 18
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "027005",
-      "civico_geocodificato": 50,
+      "civico_geocodificato": 82,
       "fuori_limite_comunale": 0,
-      "totale": 50,
+      "totale": 82,
       "civici_da_altri_comuni": 1
     },
     {
@@ -14768,9 +14789,9 @@
     },
     {
       "CODICE_ISTAT": "027008",
-      "civico_geocodificato": 18863,
+      "civico_geocodificato": 18857,
       "fuori_limite_comunale": 0,
-      "totale": 18863,
+      "totale": 18857,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14838,9 +14859,9 @@
     },
     {
       "CODICE_ISTAT": "027019",
-      "civico_geocodificato": 13268,
+      "civico_geocodificato": 13271,
       "fuori_limite_comunale": 0,
-      "totale": 13268,
+      "totale": 13271,
       "civici_da_altri_comuni": 16
     },
     {
@@ -14852,9 +14873,9 @@
     },
     {
       "CODICE_ISTAT": "027021",
-      "civico_geocodificato": 8238,
+      "civico_geocodificato": 8247,
       "fuori_limite_comunale": 0,
-      "totale": 8238,
+      "totale": 8247,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14887,9 +14908,9 @@
     },
     {
       "CODICE_ISTAT": "027026",
-      "civico_geocodificato": 5575,
+      "civico_geocodificato": 5585,
       "fuori_limite_comunale": 0,
-      "totale": 5575,
+      "totale": 5585,
       "civici_da_altri_comuni": 1
     },
     {
@@ -14922,9 +14943,9 @@
     },
     {
       "CODICE_ISTAT": "027032",
-      "civico_geocodificato": 4969,
+      "civico_geocodificato": 4968,
       "fuori_limite_comunale": 0,
-      "totale": 4969,
+      "totale": 4968,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14936,9 +14957,9 @@
     },
     {
       "CODICE_ISTAT": "027034",
-      "civico_geocodificato": 11148,
+      "civico_geocodificato": 11151,
       "fuori_limite_comunale": 0,
-      "totale": 11148,
+      "totale": 11151,
       "civici_da_altri_comuni": 0
     },
     {
@@ -14978,9 +14999,9 @@
     },
     {
       "CODICE_ISTAT": "027042",
-      "civico_geocodificato": 87389,
+      "civico_geocodificato": 87407,
       "fuori_limite_comunale": 0,
-      "totale": 87389,
+      "totale": 87407,
       "civici_da_altri_comuni": 23
     },
     {
@@ -14992,10 +15013,10 @@
     },
     {
       "CODICE_ISTAT": "028001",
-      "civico_geocodificato": 7276,
+      "civico_geocodificato": 7327,
       "fuori_limite_comunale": 0,
-      "totale": 7276,
-      "civici_da_altri_comuni": 54
+      "totale": 7327,
+      "civici_da_altri_comuni": 44
     },
     {
       "CODICE_ISTAT": "028002",
@@ -15009,13 +15030,13 @@
       "civico_geocodificato": 7638,
       "fuori_limite_comunale": 3,
       "totale": 7641,
-      "civici_da_altri_comuni": 99
+      "civici_da_altri_comuni": 92
     },
     {
       "CODICE_ISTAT": "028005",
-      "civico_geocodificato": 1117,
-      "fuori_limite_comunale": 5,
-      "totale": 1122,
+      "civico_geocodificato": 1121,
+      "fuori_limite_comunale": 0,
+      "totale": 1121,
       "civici_da_altri_comuni": 6
     },
     {
@@ -15037,7 +15058,7 @@
       "civico_geocodificato": 1782,
       "fuori_limite_comunale": 0,
       "totale": 1782,
-      "civici_da_altri_comuni": 9
+      "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "028010",
@@ -15062,9 +15083,9 @@
     },
     {
       "CODICE_ISTAT": "028013",
-      "civico_geocodificato": 3878,
+      "civico_geocodificato": 3883,
       "fuori_limite_comunale": 0,
-      "totale": 3878,
+      "totale": 3883,
       "civici_da_altri_comuni": 0
     },
     {
@@ -15076,9 +15097,9 @@
     },
     {
       "CODICE_ISTAT": "028017",
-      "civico_geocodificato": 5941,
+      "civico_geocodificato": 5945,
       "fuori_limite_comunale": 0,
-      "totale": 5941,
+      "totale": 5945,
       "civici_da_altri_comuni": 2
     },
     {
@@ -15149,13 +15170,13 @@
       "civico_geocodificato": 1273,
       "fuori_limite_comunale": 8,
       "totale": 1281,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "028032",
-      "civico_geocodificato": 8800,
+      "civico_geocodificato": 8816,
       "fuori_limite_comunale": 0,
-      "totale": 8800,
+      "totale": 8816,
       "civici_da_altri_comuni": 6
     },
     {
@@ -15163,7 +15184,7 @@
       "civico_geocodificato": 2797,
       "fuori_limite_comunale": 0,
       "totale": 2797,
-      "civici_da_altri_comuni": 9
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "028034",
@@ -15174,9 +15195,9 @@
     },
     {
       "CODICE_ISTAT": "028036",
-      "civico_geocodificato": 3268,
+      "civico_geocodificato": 3277,
       "fuori_limite_comunale": 0,
-      "totale": 3268,
+      "totale": 3277,
       "civici_da_altri_comuni": 4
     },
     {
@@ -15202,16 +15223,16 @@
     },
     {
       "CODICE_ISTAT": "028040",
-      "civico_geocodificato": 2271,
-      "fuori_limite_comunale": 38,
-      "totale": 2309,
+      "civico_geocodificato": 2295,
+      "fuori_limite_comunale": 0,
+      "totale": 2295,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "028043",
-      "civico_geocodificato": 1030,
+      "civico_geocodificato": 1032,
       "fuori_limite_comunale": 0,
-      "totale": 1030,
+      "totale": 1032,
       "civici_da_altri_comuni": 11
     },
     {
@@ -15223,9 +15244,9 @@
     },
     {
       "CODICE_ISTAT": "028046",
-      "civico_geocodificato": 3034,
+      "civico_geocodificato": 3039,
       "fuori_limite_comunale": 0,
-      "totale": 3034,
+      "totale": 3039,
       "civici_da_altri_comuni": 0
     },
     {
@@ -15254,7 +15275,7 @@
       "civico_geocodificato": 6742,
       "fuori_limite_comunale": 178,
       "totale": 6920,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "028056",
@@ -15268,7 +15289,7 @@
       "civico_geocodificato": 4426,
       "fuori_limite_comunale": 31,
       "totale": 4457,
-      "civici_da_altri_comuni": 20
+      "civici_da_altri_comuni": 16
     },
     {
       "CODICE_ISTAT": "028058",
@@ -15286,9 +15307,9 @@
     },
     {
       "CODICE_ISTAT": "028060",
-      "civico_geocodificato": 60652,
+      "civico_geocodificato": 60642,
       "fuori_limite_comunale": 0,
-      "totale": 60652,
+      "totale": 60642,
       "civici_da_altri_comuni": 30
     },
     {
@@ -15307,17 +15328,17 @@
     },
     {
       "CODICE_ISTAT": "028063",
-      "civico_geocodificato": 5477,
+      "civico_geocodificato": 5479,
       "fuori_limite_comunale": 0,
-      "totale": 5477,
+      "totale": 5479,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "028065",
-      "civico_geocodificato": 8062,
+      "civico_geocodificato": 8068,
       "fuori_limite_comunale": 0,
-      "totale": 8062,
-      "civici_da_altri_comuni": 5
+      "totale": 8068,
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "028066",
@@ -15363,16 +15384,16 @@
     },
     {
       "CODICE_ISTAT": "028073",
-      "civico_geocodificato": 2166,
+      "civico_geocodificato": 2191,
       "fuori_limite_comunale": 0,
-      "totale": 2166,
+      "totale": 2191,
       "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "028075",
-      "civico_geocodificato": 4405,
+      "civico_geocodificato": 4420,
       "fuori_limite_comunale": 0,
-      "totale": 4405,
+      "totale": 4420,
       "civici_da_altri_comuni": 0
     },
     {
@@ -15401,7 +15422,7 @@
       "civico_geocodificato": 1,
       "fuori_limite_comunale": 0,
       "totale": 1,
-      "civici_da_altri_comuni": 8
+      "civici_da_altri_comuni": 7
     },
     {
       "CODICE_ISTAT": "028085",
@@ -15450,7 +15471,7 @@
       "civico_geocodificato": 3112,
       "fuori_limite_comunale": 16,
       "totale": 3128,
-      "civici_da_altri_comuni": 13
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "028094",
@@ -15468,9 +15489,9 @@
     },
     {
       "CODICE_ISTAT": "028096",
-      "civico_geocodificato": 1696,
+      "civico_geocodificato": 1699,
       "fuori_limite_comunale": 0,
-      "totale": 1696,
+      "totale": 1699,
       "civici_da_altri_comuni": 10
     },
     {
@@ -15503,9 +15524,9 @@
     },
     {
       "CODICE_ISTAT": "028103",
-      "civico_geocodificato": 4154,
+      "civico_geocodificato": 4158,
       "fuori_limite_comunale": 0,
-      "totale": 4154,
+      "totale": 4158,
       "civici_da_altri_comuni": 1
     },
     {
@@ -15657,9 +15678,9 @@
     },
     {
       "CODICE_ISTAT": "029029",
-      "civico_geocodificato": 7287,
+      "civico_geocodificato": 7258,
       "fuori_limite_comunale": 0,
-      "totale": 7287,
+      "totale": 7258,
       "civici_da_altri_comuni": 4
     },
     {
@@ -15720,9 +15741,9 @@
     },
     {
       "CODICE_ISTAT": "029040",
-      "civico_geocodificato": 4280,
+      "civico_geocodificato": 4281,
       "fuori_limite_comunale": 0,
-      "totale": 4280,
+      "totale": 4281,
       "civici_da_altri_comuni": 0
     },
     {
@@ -15874,9 +15895,9 @@
     },
     {
       "CODICE_ISTAT": "030026",
-      "civico_geocodificato": 10945,
+      "civico_geocodificato": 10944,
       "fuori_limite_comunale": 0,
-      "totale": 10945,
+      "totale": 10944,
       "civici_da_altri_comuni": 0
     },
     {
@@ -15951,9 +15972,9 @@
     },
     {
       "CODICE_ISTAT": "030053",
-      "civico_geocodificato": 3353,
+      "civico_geocodificato": 3354,
       "fuori_limite_comunale": 0,
-      "totale": 3353,
+      "totale": 3354,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16098,16 +16119,16 @@
     },
     {
       "CODICE_ISTAT": "030118",
-      "civico_geocodificato": 4891,
+      "civico_geocodificato": 4893,
       "fuori_limite_comunale": 0,
-      "totale": 4891,
+      "totale": 4893,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "030121",
-      "civico_geocodificato": 4444,
+      "civico_geocodificato": 4446,
       "fuori_limite_comunale": 0,
-      "totale": 4444,
+      "totale": 4446,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16133,9 +16154,9 @@
     },
     {
       "CODICE_ISTAT": "030129",
-      "civico_geocodificato": 45568,
+      "civico_geocodificato": 45573,
       "fuori_limite_comunale": 2,
-      "totale": 45570,
+      "totale": 45575,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16154,16 +16175,16 @@
     },
     {
       "CODICE_ISTAT": "030135",
-      "civico_geocodificato": 553,
+      "civico_geocodificato": 555,
       "fuori_limite_comunale": 0,
-      "totale": 553,
+      "totale": 555,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "030137",
-      "civico_geocodificato": 1554,
+      "civico_geocodificato": 1556,
       "fuori_limite_comunale": 0,
-      "totale": 1554,
+      "totale": 1556,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16252,9 +16273,9 @@
     },
     {
       "CODICE_ISTAT": "031021",
-      "civico_geocodificato": 1409,
+      "civico_geocodificato": 1397,
       "fuori_limite_comunale": 0,
-      "totale": 1409,
+      "totale": 1397,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16269,6 +16290,13 @@
       "civico_geocodificato": 1366,
       "fuori_limite_comunale": 0,
       "totale": 1366,
+      "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "032001",
+      "civico_geocodificato": 2911,
+      "fuori_limite_comunale": 0,
+      "totale": 2911,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16329,9 +16357,9 @@
     },
     {
       "CODICE_ISTAT": "033012",
-      "civico_geocodificato": 3457,
+      "civico_geocodificato": 3423,
       "fuori_limite_comunale": 0,
-      "totale": 3457,
+      "totale": 3423,
       "civici_da_altri_comuni": 2
     },
     {
@@ -16385,9 +16413,9 @@
     },
     {
       "CODICE_ISTAT": "033021",
-      "civico_geocodificato": 5486,
+      "civico_geocodificato": 5536,
       "fuori_limite_comunale": 110,
-      "totale": 5596,
+      "totale": 5646,
       "civici_da_altri_comuni": 22
     },
     {
@@ -16441,9 +16469,9 @@
     },
     {
       "CODICE_ISTAT": "033032",
-      "civico_geocodificato": 29803,
+      "civico_geocodificato": 29830,
       "fuori_limite_comunale": 0,
-      "totale": 29803,
+      "totale": 29830,
       "civici_da_altri_comuni": 77
     },
     {
@@ -16518,16 +16546,16 @@
     },
     {
       "CODICE_ISTAT": "034004",
-      "civico_geocodificato": 1923,
+      "civico_geocodificato": 1916,
       "fuori_limite_comunale": 0,
-      "totale": 1923,
+      "totale": 1916,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "034006",
-      "civico_geocodificato": 2217,
+      "civico_geocodificato": 2222,
       "fuori_limite_comunale": 0,
-      "totale": 2217,
+      "totale": 2222,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16539,9 +16567,9 @@
     },
     {
       "CODICE_ISTAT": "034009",
-      "civico_geocodificato": 3660,
+      "civico_geocodificato": 3880,
       "fuori_limite_comunale": 0,
-      "totale": 3660,
+      "totale": 3880,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16560,9 +16588,9 @@
     },
     {
       "CODICE_ISTAT": "034013",
-      "civico_geocodificato": 2750,
+      "civico_geocodificato": 2772,
       "fuori_limite_comunale": 0,
-      "totale": 2750,
+      "totale": 2772,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16574,9 +16602,9 @@
     },
     {
       "CODICE_ISTAT": "034015",
-      "civico_geocodificato": 3093,
+      "civico_geocodificato": 3099,
       "fuori_limite_comunale": 0,
-      "totale": 3093,
+      "totale": 3099,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16616,16 +16644,16 @@
     },
     {
       "CODICE_ISTAT": "034023",
-      "civico_geocodificato": 4002,
+      "civico_geocodificato": 4036,
       "fuori_limite_comunale": 0,
-      "totale": 4002,
+      "totale": 4036,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "034024",
-      "civico_geocodificato": 4016,
+      "civico_geocodificato": 3884,
       "fuori_limite_comunale": 1,
-      "totale": 4017,
+      "totale": 3885,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16644,9 +16672,9 @@
     },
     {
       "CODICE_ISTAT": "034027",
-      "civico_geocodificato": 35917,
+      "civico_geocodificato": 35953,
       "fuori_limite_comunale": 0,
-      "totale": 35917,
+      "totale": 35953,
       "civici_da_altri_comuni": 12
     },
     {
@@ -16665,9 +16693,9 @@
     },
     {
       "CODICE_ISTAT": "034031",
-      "civico_geocodificato": 1671,
+      "civico_geocodificato": 1701,
       "fuori_limite_comunale": 0,
-      "totale": 1671,
+      "totale": 1701,
       "civici_da_altri_comuni": 0
     },
     {
@@ -16833,9 +16861,9 @@
     },
     {
       "CODICE_ISTAT": "035016",
-      "civico_geocodificato": 5826,
+      "civico_geocodificato": 5827,
       "fuori_limite_comunale": 2,
-      "totale": 5828,
+      "totale": 5829,
       "civici_da_altri_comuni": 1
     },
     {
@@ -16924,17 +16952,17 @@
     },
     {
       "CODICE_ISTAT": "035032",
-      "civico_geocodificato": 5013,
+      "civico_geocodificato": 5009,
       "fuori_limite_comunale": 0,
-      "totale": 5013,
+      "totale": 5009,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "035033",
-      "civico_geocodificato": 47939,
+      "civico_geocodificato": 48056,
       "fuori_limite_comunale": 0,
-      "totale": 47939,
-      "civici_da_altri_comuni": 2
+      "totale": 48056,
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "035034",
@@ -17057,16 +17085,16 @@
     },
     {
       "CODICE_ISTAT": "036005",
-      "civico_geocodificato": 31866,
+      "civico_geocodificato": 31872,
       "fuori_limite_comunale": 0,
-      "totale": 31866,
+      "totale": 31872,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "036006",
-      "civico_geocodificato": 13266,
+      "civico_geocodificato": 13279,
       "fuori_limite_comunale": 0,
-      "totale": 13266,
+      "totale": 13279,
       "civici_da_altri_comuni": 5
     },
     {
@@ -17099,9 +17127,9 @@
     },
     {
       "CODICE_ISTAT": "036011",
-      "civico_geocodificato": 3316,
+      "civico_geocodificato": 3317,
       "fuori_limite_comunale": 0,
-      "totale": 3316,
+      "totale": 3317,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17120,9 +17148,9 @@
     },
     {
       "CODICE_ISTAT": "036015",
-      "civico_geocodificato": 10667,
+      "civico_geocodificato": 10671,
       "fuori_limite_comunale": 0,
-      "totale": 10667,
+      "totale": 10671,
       "civici_da_altri_comuni": 5
     },
     {
@@ -17148,9 +17176,9 @@
     },
     {
       "CODICE_ISTAT": "036019",
-      "civico_geocodificato": 9249,
+      "civico_geocodificato": 9252,
       "fuori_limite_comunale": 0,
-      "totale": 9249,
+      "totale": 9252,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17239,9 +17267,9 @@
     },
     {
       "CODICE_ISTAT": "036033",
-      "civico_geocodificato": 2444,
+      "civico_geocodificato": 2445,
       "fuori_limite_comunale": 0,
-      "totale": 2444,
+      "totale": 2445,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17274,9 +17302,9 @@
     },
     {
       "CODICE_ISTAT": "036038",
-      "civico_geocodificato": 2021,
+      "civico_geocodificato": 2022,
       "fuori_limite_comunale": 0,
-      "totale": 2021,
+      "totale": 2022,
       "civici_da_altri_comuni": 1
     },
     {
@@ -17288,9 +17316,9 @@
     },
     {
       "CODICE_ISTAT": "036040",
-      "civico_geocodificato": 17281,
+      "civico_geocodificato": 17285,
       "fuori_limite_comunale": 0,
-      "totale": 17281,
+      "totale": 17285,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17309,16 +17337,16 @@
     },
     {
       "CODICE_ISTAT": "036043",
-      "civico_geocodificato": 3744,
+      "civico_geocodificato": 3743,
       "fuori_limite_comunale": 0,
-      "totale": 3744,
+      "totale": 3743,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "036044",
-      "civico_geocodificato": 5619,
+      "civico_geocodificato": 5621,
       "fuori_limite_comunale": 0,
-      "totale": 5619,
+      "totale": 5621,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17372,9 +17400,9 @@
     },
     {
       "CODICE_ISTAT": "037006",
-      "civico_geocodificato": 77608,
+      "civico_geocodificato": 77618,
       "fuori_limite_comunale": 0,
-      "totale": 77608,
+      "totale": 77618,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17407,9 +17435,9 @@
     },
     {
       "CODICE_ISTAT": "037011",
-      "civico_geocodificato": 5326,
+      "civico_geocodificato": 5329,
       "fuori_limite_comunale": 0,
-      "totale": 5326,
+      "totale": 5329,
       "civici_da_altri_comuni": 2
     },
     {
@@ -17456,9 +17484,9 @@
     },
     {
       "CODICE_ISTAT": "037019",
-      "civico_geocodificato": 4309,
+      "civico_geocodificato": 4308,
       "fuori_limite_comunale": 0,
-      "totale": 4309,
+      "totale": 4308,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17484,9 +17512,9 @@
     },
     {
       "CODICE_ISTAT": "037024",
-      "civico_geocodificato": 5435,
+      "civico_geocodificato": 5439,
       "fuori_limite_comunale": 0,
-      "totale": 5435,
+      "totale": 5439,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17568,9 +17596,9 @@
     },
     {
       "CODICE_ISTAT": "037037",
-      "civico_geocodificato": 6393,
+      "civico_geocodificato": 6396,
       "fuori_limite_comunale": 0,
-      "totale": 6393,
+      "totale": 6396,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17582,9 +17610,9 @@
     },
     {
       "CODICE_ISTAT": "037039",
-      "civico_geocodificato": 7428,
+      "civico_geocodificato": 7432,
       "fuori_limite_comunale": 0,
-      "totale": 7428,
+      "totale": 7432,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17631,16 +17659,16 @@
     },
     {
       "CODICE_ISTAT": "037047",
-      "civico_geocodificato": 4396,
+      "civico_geocodificato": 4394,
       "fuori_limite_comunale": 0,
-      "totale": 4396,
+      "totale": 4394,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "037048",
-      "civico_geocodificato": 3367,
+      "civico_geocodificato": 3371,
       "fuori_limite_comunale": 0,
-      "totale": 3367,
+      "totale": 3371,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17687,9 +17715,9 @@
     },
     {
       "CODICE_ISTAT": "037056",
-      "civico_geocodificato": 2416,
+      "civico_geocodificato": 2423,
       "fuori_limite_comunale": 0,
-      "totale": 2416,
+      "totale": 2423,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17743,9 +17771,9 @@
     },
     {
       "CODICE_ISTAT": "038004",
-      "civico_geocodificato": 12509,
+      "civico_geocodificato": 12513,
       "fuori_limite_comunale": 0,
-      "totale": 12509,
+      "totale": 12513,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17757,16 +17785,16 @@
     },
     {
       "CODICE_ISTAT": "038006",
-      "civico_geocodificato": 37889,
+      "civico_geocodificato": 37890,
       "fuori_limite_comunale": 0,
-      "totale": 37889,
+      "totale": 37890,
       "civici_da_altri_comuni": 42
     },
     {
       "CODICE_ISTAT": "038007",
-      "civico_geocodificato": 10877,
+      "civico_geocodificato": 10881,
       "fuori_limite_comunale": 0,
-      "totale": 10877,
+      "totale": 10881,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17785,9 +17813,9 @@
     },
     {
       "CODICE_ISTAT": "038011",
-      "civico_geocodificato": 2842,
+      "civico_geocodificato": 2848,
       "fuori_limite_comunale": 0,
-      "totale": 2842,
+      "totale": 2848,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17827,9 +17855,9 @@
     },
     {
       "CODICE_ISTAT": "038022",
-      "civico_geocodificato": 4008,
+      "civico_geocodificato": 3738,
       "fuori_limite_comunale": 0,
-      "totale": 4008,
+      "totale": 3738,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17855,44 +17883,44 @@
     },
     {
       "CODICE_ISTAT": "038029",
-      "civico_geocodificato": 5905,
+      "civico_geocodificato": 5915,
       "fuori_limite_comunale": 0,
-      "totale": 5905,
+      "totale": 5915,
       "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "038030",
-      "civico_geocodificato": 4746,
+      "civico_geocodificato": 4747,
       "fuori_limite_comunale": 0,
-      "totale": 4746,
+      "totale": 4747,
       "civici_da_altri_comuni": 5
     },
     {
       "CODICE_ISTAT": "039001",
-      "civico_geocodificato": 9175,
+      "civico_geocodificato": 9176,
       "fuori_limite_comunale": 0,
-      "totale": 9175,
+      "totale": 9176,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "039002",
-      "civico_geocodificato": 12454,
+      "civico_geocodificato": 12453,
       "fuori_limite_comunale": 0,
-      "totale": 12454,
+      "totale": 12453,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "039003",
-      "civico_geocodificato": 1443,
+      "civico_geocodificato": 1444,
       "fuori_limite_comunale": 0,
-      "totale": 1443,
+      "totale": 1444,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "039004",
-      "civico_geocodificato": 4466,
+      "civico_geocodificato": 4472,
       "fuori_limite_comunale": 0,
-      "totale": 4466,
+      "totale": 4472,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17904,16 +17932,16 @@
     },
     {
       "CODICE_ISTAT": "039006",
-      "civico_geocodificato": 4722,
+      "civico_geocodificato": 4731,
       "fuori_limite_comunale": 0,
-      "totale": 4722,
+      "totale": 4731,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "039007",
-      "civico_geocodificato": 16687,
+      "civico_geocodificato": 16691,
       "fuori_limite_comunale": 0,
-      "totale": 16687,
+      "totale": 16691,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17925,16 +17953,16 @@
     },
     {
       "CODICE_ISTAT": "039009",
-      "civico_geocodificato": 5101,
+      "civico_geocodificato": 5102,
       "fuori_limite_comunale": 0,
-      "totale": 5101,
+      "totale": 5102,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "039010",
-      "civico_geocodificato": 19561,
+      "civico_geocodificato": 19568,
       "fuori_limite_comunale": 0,
-      "totale": 19561,
+      "totale": 19568,
       "civici_da_altri_comuni": 2
     },
     {
@@ -17946,9 +17974,9 @@
     },
     {
       "CODICE_ISTAT": "039012",
-      "civico_geocodificato": 22183,
+      "civico_geocodificato": 22186,
       "fuori_limite_comunale": 0,
-      "totale": 22183,
+      "totale": 22186,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17960,9 +17988,9 @@
     },
     {
       "CODICE_ISTAT": "039014",
-      "civico_geocodificato": 78263,
+      "civico_geocodificato": 78363,
       "fuori_limite_comunale": 0,
-      "totale": 78263,
+      "totale": 78363,
       "civici_da_altri_comuni": 0
     },
     {
@@ -17995,9 +18023,9 @@
     },
     {
       "CODICE_ISTAT": "040001",
-      "civico_geocodificato": 3674,
+      "civico_geocodificato": 3676,
       "fuori_limite_comunale": 0,
-      "totale": 3674,
+      "totale": 3676,
       "civici_da_altri_comuni": 4
     },
     {
@@ -18023,9 +18051,9 @@
     },
     {
       "CODICE_ISTAT": "040007",
-      "civico_geocodificato": 37767,
+      "civico_geocodificato": 37771,
       "fuori_limite_comunale": 0,
-      "totale": 37767,
+      "totale": 37771,
       "civici_da_altri_comuni": 7
     },
     {
@@ -18051,9 +18079,9 @@
     },
     {
       "CODICE_ISTAT": "040012",
-      "civico_geocodificato": 51592,
+      "civico_geocodificato": 51647,
       "fuori_limite_comunale": 0,
-      "totale": 51592,
+      "totale": 51647,
       "civici_da_altri_comuni": 2
     },
     {
@@ -18072,16 +18100,16 @@
     },
     {
       "CODICE_ISTAT": "040015",
-      "civico_geocodificato": 6439,
+      "civico_geocodificato": 6462,
       "fuori_limite_comunale": 0,
-      "totale": 6439,
+      "totale": 6462,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "040016",
-      "civico_geocodificato": 7182,
+      "civico_geocodificato": 7187,
       "fuori_limite_comunale": 0,
-      "totale": 7182,
+      "totale": 7187,
       "civici_da_altri_comuni": 8
     },
     {
@@ -18100,9 +18128,9 @@
     },
     {
       "CODICE_ISTAT": "040020",
-      "civico_geocodificato": 4025,
+      "civico_geocodificato": 4026,
       "fuori_limite_comunale": 0,
-      "totale": 4025,
+      "totale": 4026,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18114,9 +18142,9 @@
     },
     {
       "CODICE_ISTAT": "040028",
-      "civico_geocodificato": 788,
+      "civico_geocodificato": 790,
       "fuori_limite_comunale": 0,
-      "totale": 788,
+      "totale": 790,
       "civici_da_altri_comuni": 2
     },
     {
@@ -18156,9 +18184,9 @@
     },
     {
       "CODICE_ISTAT": "040041",
-      "civico_geocodificato": 6963,
+      "civico_geocodificato": 6977,
       "fuori_limite_comunale": 5,
-      "totale": 6968,
+      "totale": 6982,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18170,9 +18198,9 @@
     },
     {
       "CODICE_ISTAT": "040044",
-      "civico_geocodificato": 2351,
+      "civico_geocodificato": 2353,
       "fuori_limite_comunale": 0,
-      "totale": 2351,
+      "totale": 2353,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18184,9 +18212,9 @@
     },
     {
       "CODICE_ISTAT": "040046",
-      "civico_geocodificato": 2441,
+      "civico_geocodificato": 2435,
       "fuori_limite_comunale": 0,
-      "totale": 2441,
+      "totale": 2435,
       "civici_da_altri_comuni": 3
     },
     {
@@ -18254,9 +18282,9 @@
     },
     {
       "CODICE_ISTAT": "041013",
-      "civico_geocodificato": 23528,
+      "civico_geocodificato": 24020,
       "fuori_limite_comunale": 0,
-      "totale": 23528,
+      "totale": 24020,
       "civici_da_altri_comuni": 18
     },
     {
@@ -18268,9 +18296,9 @@
     },
     {
       "CODICE_ISTAT": "041015",
-      "civico_geocodificato": 6887,
+      "civico_geocodificato": 6892,
       "fuori_limite_comunale": 0,
-      "totale": 6887,
+      "totale": 6892,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18555,9 +18583,9 @@
     },
     {
       "CODICE_ISTAT": "042014",
-      "civico_geocodificato": 5918,
+      "civico_geocodificato": 5922,
       "fuori_limite_comunale": 0,
-      "totale": 5918,
+      "totale": 5922,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18716,9 +18744,9 @@
     },
     {
       "CODICE_ISTAT": "042045",
-      "civico_geocodificato": 17958,
+      "civico_geocodificato": 17959,
       "fuori_limite_comunale": 0,
-      "totale": 17958,
+      "totale": 17959,
       "civici_da_altri_comuni": 1
     },
     {
@@ -18807,9 +18835,9 @@
     },
     {
       "CODICE_ISTAT": "043023",
-      "civico_geocodificato": 19886,
+      "civico_geocodificato": 19907,
       "fuori_limite_comunale": 0,
-      "totale": 19886,
+      "totale": 19907,
       "civici_da_altri_comuni": 0
     },
     {
@@ -18971,7 +18999,7 @@
       "civico_geocodificato": 2904,
       "fuori_limite_comunale": 0,
       "totale": 2904,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "044002",
@@ -18982,9 +19010,9 @@
     },
     {
       "CODICE_ISTAT": "044007",
-      "civico_geocodificato": 15653,
+      "civico_geocodificato": 15660,
       "fuori_limite_comunale": 0,
-      "totale": 15653,
+      "totale": 15660,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19031,9 +19059,9 @@
     },
     {
       "CODICE_ISTAT": "044029",
-      "civico_geocodificato": 562,
+      "civico_geocodificato": 600,
       "fuori_limite_comunale": 0,
-      "totale": 562,
+      "totale": 600,
       "civici_da_altri_comuni": 5
     },
     {
@@ -19136,9 +19164,9 @@
     },
     {
       "CODICE_ISTAT": "045003",
-      "civico_geocodificato": 27053,
+      "civico_geocodificato": 27054,
       "fuori_limite_comunale": 0,
-      "totale": 27053,
+      "totale": 27054,
       "civici_da_altri_comuni": 1
     },
     {
@@ -19318,9 +19346,9 @@
     },
     {
       "CODICE_ISTAT": "046017",
-      "civico_geocodificato": 47029,
+      "civico_geocodificato": 47039,
       "fuori_limite_comunale": 0,
-      "totale": 47029,
+      "totale": 47039,
       "civici_da_altri_comuni": 5
     },
     {
@@ -19360,9 +19388,9 @@
     },
     {
       "CODICE_ISTAT": "046030",
-      "civico_geocodificato": 3845,
+      "civico_geocodificato": 3839,
       "fuori_limite_comunale": 4,
-      "totale": 3849,
+      "totale": 3843,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19374,9 +19402,9 @@
     },
     {
       "CODICE_ISTAT": "046033",
-      "civico_geocodificato": 30914,
+      "civico_geocodificato": 30915,
       "fuori_limite_comunale": 1,
-      "totale": 30915,
+      "totale": 30916,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19437,9 +19465,9 @@
     },
     {
       "CODICE_ISTAT": "047009",
-      "civico_geocodificato": 13326,
+      "civico_geocodificato": 13325,
       "fuori_limite_comunale": 0,
-      "totale": 13326,
+      "totale": 13325,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19542,9 +19570,9 @@
     },
     {
       "CODICE_ISTAT": "048005",
-      "civico_geocodificato": 7320,
+      "civico_geocodificato": 7321,
       "fuori_limite_comunale": 0,
-      "totale": 7320,
+      "totale": 7321,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19591,10 +19619,10 @@
     },
     {
       "CODICE_ISTAT": "048017",
-      "civico_geocodificato": 109116,
+      "civico_geocodificato": 109124,
       "fuori_limite_comunale": 0,
-      "totale": 109116,
-      "civici_da_altri_comuni": 11
+      "totale": 109124,
+      "civici_da_altri_comuni": 4
     },
     {
       "CODICE_ISTAT": "048018",
@@ -19640,9 +19668,9 @@
     },
     {
       "CODICE_ISTAT": "048028",
-      "civico_geocodificato": 6098,
+      "civico_geocodificato": 6110,
       "fuori_limite_comunale": 0,
-      "totale": 6098,
+      "totale": 6110,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19675,9 +19703,9 @@
     },
     {
       "CODICE_ISTAT": "048036",
-      "civico_geocodificato": 5296,
+      "civico_geocodificato": 5293,
       "fuori_limite_comunale": 2,
-      "totale": 5298,
+      "totale": 5295,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19731,9 +19759,9 @@
     },
     {
       "CODICE_ISTAT": "048049",
-      "civico_geocodificato": 4439,
+      "civico_geocodificato": 4440,
       "fuori_limite_comunale": 0,
-      "totale": 4439,
+      "totale": 4440,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19766,9 +19794,9 @@
     },
     {
       "CODICE_ISTAT": "049004",
-      "civico_geocodificato": 160,
+      "civico_geocodificato": 174,
       "fuori_limite_comunale": 0,
-      "totale": 160,
+      "totale": 174,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19822,9 +19850,9 @@
     },
     {
       "CODICE_ISTAT": "049018",
-      "civico_geocodificato": 8382,
+      "civico_geocodificato": 8388,
       "fuori_limite_comunale": 0,
-      "totale": 8382,
+      "totale": 8388,
       "civici_da_altri_comuni": 0
     },
     {
@@ -19990,9 +20018,9 @@
     },
     {
       "CODICE_ISTAT": "050029",
-      "civico_geocodificato": 11613,
+      "civico_geocodificato": 11698,
       "fuori_limite_comunale": 0,
-      "totale": 11613,
+      "totale": 11698,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20046,9 +20074,9 @@
     },
     {
       "CODICE_ISTAT": "050038",
-      "civico_geocodificato": 5958,
+      "civico_geocodificato": 5941,
       "fuori_limite_comunale": 0,
-      "totale": 5958,
+      "totale": 5941,
       "civici_da_altri_comuni": 1
     },
     {
@@ -20060,9 +20088,9 @@
     },
     {
       "CODICE_ISTAT": "050040",
-      "civico_geocodificato": 10716,
+      "civico_geocodificato": 10713,
       "fuori_limite_comunale": 0,
-      "totale": 10716,
+      "totale": 10713,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20137,9 +20165,9 @@
     },
     {
       "CODICE_ISTAT": "051013",
-      "civico_geocodificato": 8,
+      "civico_geocodificato": 9,
       "fuori_limite_comunale": 0,
-      "totale": 8,
+      "totale": 9,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20186,9 +20214,9 @@
     },
     {
       "CODICE_ISTAT": "051022",
-      "civico_geocodificato": 1845,
+      "civico_geocodificato": 1846,
       "fuori_limite_comunale": 0,
-      "totale": 1845,
+      "totale": 1846,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20235,9 +20263,9 @@
     },
     {
       "CODICE_ISTAT": "051033",
-      "civico_geocodificato": 4550,
+      "civico_geocodificato": 4551,
       "fuori_limite_comunale": 0,
-      "totale": 4550,
+      "totale": 4551,
       "civici_da_altri_comuni": 1
     },
     {
@@ -20431,9 +20459,9 @@
     },
     {
       "CODICE_ISTAT": "052025",
-      "civico_geocodificato": 892,
+      "civico_geocodificato": 891,
       "fuori_limite_comunale": 2,
-      "totale": 894,
+      "totale": 893,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20459,9 +20487,9 @@
     },
     {
       "CODICE_ISTAT": "052032",
-      "civico_geocodificato": 19488,
+      "civico_geocodificato": 19489,
       "fuori_limite_comunale": 0,
-      "totale": 19488,
+      "totale": 19489,
       "civici_da_altri_comuni": 11
     },
     {
@@ -20473,9 +20501,9 @@
     },
     {
       "CODICE_ISTAT": "052035",
-      "civico_geocodificato": 5288,
+      "civico_geocodificato": 5287,
       "fuori_limite_comunale": 7,
-      "totale": 5295,
+      "totale": 5294,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20529,30 +20557,30 @@
     },
     {
       "CODICE_ISTAT": "053009",
-      "civico_geocodificato": 10722,
+      "civico_geocodificato": 10735,
       "fuori_limite_comunale": 0,
-      "totale": 10722,
+      "totale": 10735,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "053011",
-      "civico_geocodificato": 36514,
+      "civico_geocodificato": 36513,
       "fuori_limite_comunale": 0,
-      "totale": 36514,
+      "totale": 36513,
       "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "053013",
-      "civico_geocodificato": 2205,
+      "civico_geocodificato": 2218,
       "fuori_limite_comunale": 0,
-      "totale": 2205,
+      "totale": 2218,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "053015",
-      "civico_geocodificato": 3077,
+      "civico_geocodificato": 3076,
       "fuori_limite_comunale": 0,
-      "totale": 3077,
+      "totale": 3076,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20571,9 +20599,9 @@
     },
     {
       "CODICE_ISTAT": "053018",
-      "civico_geocodificato": 8494,
+      "civico_geocodificato": 8503,
       "fuori_limite_comunale": 1,
-      "totale": 8495,
+      "totale": 8504,
       "civici_da_altri_comuni": 2
     },
     {
@@ -20679,7 +20707,7 @@
       "civico_geocodificato": 22601,
       "fuori_limite_comunale": 1,
       "totale": 22602,
-      "civici_da_altri_comuni": 6
+      "civici_da_altri_comuni": 7
     },
     {
       "CODICE_ISTAT": "054014",
@@ -20690,9 +20718,9 @@
     },
     {
       "CODICE_ISTAT": "054015",
-      "civico_geocodificato": 8055,
+      "civico_geocodificato": 8064,
       "fuori_limite_comunale": 0,
-      "totale": 8055,
+      "totale": 8064,
       "civici_da_altri_comuni": 5
     },
     {
@@ -20732,9 +20760,9 @@
     },
     {
       "CODICE_ISTAT": "054023",
-      "civico_geocodificato": 6245,
+      "civico_geocodificato": 6244,
       "fuori_limite_comunale": 0,
-      "totale": 6245,
+      "totale": 6244,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20816,9 +20844,9 @@
     },
     {
       "CODICE_ISTAT": "054039",
-      "civico_geocodificato": 61625,
+      "civico_geocodificato": 61627,
       "fuori_limite_comunale": 0,
-      "totale": 61625,
+      "totale": 61627,
       "civici_da_altri_comuni": 16
     },
     {
@@ -20830,9 +20858,9 @@
     },
     {
       "CODICE_ISTAT": "054044",
-      "civico_geocodificato": 5560,
+      "civico_geocodificato": 5564,
       "fuori_limite_comunale": 0,
-      "totale": 5560,
+      "totale": 5564,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20865,16 +20893,16 @@
     },
     {
       "CODICE_ISTAT": "054052",
-      "civico_geocodificato": 10712,
+      "civico_geocodificato": 10711,
       "fuori_limite_comunale": 0,
-      "totale": 10712,
+      "totale": 10711,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "054053",
-      "civico_geocodificato": 2353,
+      "civico_geocodificato": 2354,
       "fuori_limite_comunale": 0,
-      "totale": 2353,
+      "totale": 2354,
       "civici_da_altri_comuni": 0
     },
     {
@@ -20977,9 +21005,9 @@
     },
     {
       "CODICE_ISTAT": "055017",
-      "civico_geocodificato": 2985,
+      "civico_geocodificato": 3030,
       "fuori_limite_comunale": 0,
-      "totale": 2985,
+      "totale": 3030,
       "civici_da_altri_comuni": 32
     },
     {
@@ -21019,9 +21047,9 @@
     },
     {
       "CODICE_ISTAT": "055023",
-      "civico_geocodificato": 11189,
+      "civico_geocodificato": 11202,
       "fuori_limite_comunale": 0,
-      "totale": 11189,
+      "totale": 11202,
       "civici_da_altri_comuni": 25
     },
     {
@@ -21075,9 +21103,9 @@
     },
     {
       "CODICE_ISTAT": "055032",
-      "civico_geocodificato": 31995,
+      "civico_geocodificato": 32002,
       "fuori_limite_comunale": 0,
-      "totale": 31995,
+      "totale": 32002,
       "civici_da_altri_comuni": 9
     },
     {
@@ -21131,8 +21159,8 @@
     },
     {
       "CODICE_ISTAT": "056009",
-      "civico_geocodificato": 1780,
-      "fuori_limite_comunale": 14,
+      "civico_geocodificato": 1793,
+      "fuori_limite_comunale": 1,
       "totale": 1794,
       "civici_da_altri_comuni": 0
     },
@@ -21159,9 +21187,9 @@
     },
     {
       "CODICE_ISTAT": "056017",
-      "civico_geocodificato": 2361,
+      "civico_geocodificato": 2362,
       "fuori_limite_comunale": 4,
-      "totale": 2365,
+      "totale": 2366,
       "civici_da_altri_comuni": 0
     },
     {
@@ -21337,7 +21365,7 @@
       "civico_geocodificato": 2950,
       "fuori_limite_comunale": 6,
       "totale": 2956,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "056049",
@@ -21393,14 +21421,14 @@
       "civico_geocodificato": 28217,
       "fuori_limite_comunale": 0,
       "totale": 28217,
-      "civici_da_altri_comuni": 14
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "056060",
       "civico_geocodificato": 2787,
       "fuori_limite_comunale": 0,
       "totale": 2787,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "057002",
@@ -21831,9 +21859,9 @@
     },
     {
       "CODICE_ISTAT": "058007",
-      "civico_geocodificato": 24972,
+      "civico_geocodificato": 24973,
       "fuori_limite_comunale": 0,
-      "totale": 24972,
+      "totale": 24973,
       "civici_da_altri_comuni": 454
     },
     {
@@ -22044,7 +22072,7 @@
       "civico_geocodificato": 22274,
       "fuori_limite_comunale": 0,
       "totale": 22274,
-      "civici_da_altri_comuni": 649
+      "civici_da_altri_comuni": 648
     },
     {
       "CODICE_ISTAT": "058048",
@@ -22230,9 +22258,9 @@
     },
     {
       "CODICE_ISTAT": "058079",
-      "civico_geocodificato": 18968,
+      "civico_geocodificato": 19038,
       "fuori_limite_comunale": 0,
-      "totale": 18968,
+      "totale": 19038,
       "civici_da_altri_comuni": 448
     },
     {
@@ -22286,10 +22314,10 @@
     },
     {
       "CODICE_ISTAT": "058091",
-      "civico_geocodificato": 516491,
+      "civico_geocodificato": 516530,
       "fuori_limite_comunale": 0,
-      "totale": 516491,
-      "civici_da_altri_comuni": 8681
+      "totale": 516530,
+      "civici_da_altri_comuni": 8782
     },
     {
       "CODICE_ISTAT": "058093",
@@ -22489,9 +22517,9 @@
     },
     {
       "CODICE_ISTAT": "059011",
-      "civico_geocodificato": 30150,
+      "civico_geocodificato": 30216,
       "fuori_limite_comunale": 0,
-      "totale": 30150,
+      "totale": 30216,
       "civici_da_altri_comuni": 42
     },
     {
@@ -22503,9 +22531,9 @@
     },
     {
       "CODICE_ISTAT": "059014",
-      "civico_geocodificato": 17102,
-      "fuori_limite_comunale": 28,
-      "totale": 17130,
+      "civico_geocodificato": 17070,
+      "fuori_limite_comunale": 27,
+      "totale": 17097,
       "civici_da_altri_comuni": 0
     },
     {
@@ -22513,7 +22541,7 @@
       "civico_geocodificato": 2941,
       "fuori_limite_comunale": 272,
       "totale": 3213,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "059016",
@@ -22545,9 +22573,9 @@
     },
     {
       "CODICE_ISTAT": "059023",
-      "civico_geocodificato": 1465,
+      "civico_geocodificato": 1466,
       "fuori_limite_comunale": 0,
-      "totale": 1465,
+      "totale": 1466,
       "civici_da_altri_comuni": 1
     },
     {
@@ -22706,9 +22734,9 @@
     },
     {
       "CODICE_ISTAT": "060019",
-      "civico_geocodificato": 11243,
+      "civico_geocodificato": 11255,
       "fuori_limite_comunale": 43,
-      "totale": 11286,
+      "totale": 11298,
       "civici_da_altri_comuni": 27
     },
     {
@@ -23161,8 +23189,8 @@
     },
     {
       "CODICE_ISTAT": "061021",
-      "civico_geocodificato": 2160,
-      "fuori_limite_comunale": 10,
+      "civico_geocodificato": 2167,
+      "fuori_limite_comunale": 3,
       "totale": 2170,
       "civici_da_altri_comuni": 0
     },
@@ -23192,7 +23220,7 @@
       "civico_geocodificato": 2494,
       "fuori_limite_comunale": 0,
       "totale": 2494,
-      "civici_da_altri_comuni": 7
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "061033",
@@ -23259,9 +23287,9 @@
     },
     {
       "CODICE_ISTAT": "061047",
-      "civico_geocodificato": 4805,
+      "civico_geocodificato": 4815,
       "fuori_limite_comunale": 0,
-      "totale": 4805,
+      "totale": 4815,
       "civici_da_altri_comuni": 0
     },
     {
@@ -23416,7 +23444,7 @@
       "civico_geocodificato": 4953,
       "fuori_limite_comunale": 0,
       "totale": 4953,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "061082",
@@ -23430,6 +23458,13 @@
       "civico_geocodificato": 1946,
       "fuori_limite_comunale": 0,
       "totale": 1946,
+      "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "061086",
+      "civico_geocodificato": 14,
+      "fuori_limite_comunale": 0,
+      "totale": 14,
       "civici_da_altri_comuni": 0
     },
     {
@@ -23560,9 +23595,9 @@
     },
     {
       "CODICE_ISTAT": "062008",
-      "civico_geocodificato": 17626,
+      "civico_geocodificato": 17608,
       "fuori_limite_comunale": 0,
-      "totale": 17626,
+      "totale": 17608,
       "civici_da_altri_comuni": 0
     },
     {
@@ -23602,9 +23637,9 @@
     },
     {
       "CODICE_ISTAT": "062014",
-      "civico_geocodificato": 1113,
+      "civico_geocodificato": 1115,
       "fuori_limite_comunale": 0,
-      "totale": 1113,
+      "totale": 1115,
       "civici_da_altri_comuni": 0
     },
     {
@@ -23836,19 +23871,19 @@
       "civico_geocodificato": 2015,
       "fuori_limite_comunale": 0,
       "totale": 2015,
-      "civici_da_altri_comuni": 12
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "062051",
       "civico_geocodificato": 1234,
       "fuori_limite_comunale": 0,
       "totale": 1234,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "062052",
-      "civico_geocodificato": 1773,
-      "fuori_limite_comunale": 24,
+      "civico_geocodificato": 1796,
+      "fuori_limite_comunale": 1,
       "totale": 1797,
       "civici_da_altri_comuni": 0
     },
@@ -23871,7 +23906,7 @@
       "civico_geocodificato": 8674,
       "fuori_limite_comunale": 0,
       "totale": 8674,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "062058",
@@ -23948,7 +23983,7 @@
       "civico_geocodificato": 2671,
       "fuori_limite_comunale": 0,
       "totale": 2671,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 4
     },
     {
       "CODICE_ISTAT": "062072",
@@ -24001,9 +24036,9 @@
     },
     {
       "CODICE_ISTAT": "063003",
-      "civico_geocodificato": 3974,
+      "civico_geocodificato": 3971,
       "fuori_limite_comunale": 7,
-      "totale": 3981,
+      "totale": 3978,
       "civici_da_altri_comuni": 1
     },
     {
@@ -24099,9 +24134,9 @@
     },
     {
       "CODICE_ISTAT": "063023",
-      "civico_geocodificato": 12396,
+      "civico_geocodificato": 12397,
       "fuori_limite_comunale": 21,
-      "totale": 12417,
+      "totale": 12418,
       "civici_da_altri_comuni": 20
     },
     {
@@ -24228,7 +24263,7 @@
       "civico_geocodificato": 6119,
       "fuori_limite_comunale": 13,
       "totale": 6132,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "063048",
@@ -24463,9 +24498,9 @@
     },
     {
       "CODICE_ISTAT": "064008",
-      "civico_geocodificato": 16640,
+      "civico_geocodificato": 16641,
       "fuori_limite_comunale": 8,
-      "totale": 16648,
+      "totale": 16649,
       "civici_da_altri_comuni": 2
     },
     {
@@ -24659,9 +24694,9 @@
     },
     {
       "CODICE_ISTAT": "064049",
-      "civico_geocodificato": 2915,
+      "civico_geocodificato": 2914,
       "fuori_limite_comunale": 9,
-      "totale": 2924,
+      "totale": 2923,
       "civici_da_altri_comuni": 5
     },
     {
@@ -24932,9 +24967,9 @@
     },
     {
       "CODICE_ISTAT": "065001",
-      "civico_geocodificato": 5,
+      "civico_geocodificato": 8,
       "fuori_limite_comunale": 0,
-      "totale": 5,
+      "totale": 8,
       "civici_da_altri_comuni": 0
     },
     {
@@ -24957,6 +24992,13 @@
       "fuori_limite_comunale": 0,
       "totale": 535,
       "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "065005",
+      "civico_geocodificato": 5,
+      "fuori_limite_comunale": 0,
+      "totale": 5,
+      "civici_da_altri_comuni": 10
     },
     {
       "CODICE_ISTAT": "065006",
@@ -25163,9 +25205,9 @@
     },
     {
       "CODICE_ISTAT": "065037",
-      "civico_geocodificato": 11043,
+      "civico_geocodificato": 11049,
       "fuori_limite_comunale": 0,
-      "totale": 11043,
+      "totale": 11049,
       "civici_da_altri_comuni": 0
     },
     {
@@ -25240,9 +25282,9 @@
     },
     {
       "CODICE_ISTAT": "065050",
-      "civico_geocodificato": 14471,
+      "civico_geocodificato": 14476,
       "fuori_limite_comunale": 0,
-      "totale": 14471,
+      "totale": 14476,
       "civici_da_altri_comuni": 0
     },
     {
@@ -25394,9 +25436,9 @@
     },
     {
       "CODICE_ISTAT": "065078",
-      "civico_geocodificato": 12628,
+      "civico_geocodificato": 12629,
       "fuori_limite_comunale": 0,
-      "totale": 12628,
+      "totale": 12629,
       "civici_da_altri_comuni": 0
     },
     {
@@ -25463,6 +25505,13 @@
       "civici_da_altri_comuni": 0
     },
     {
+      "CODICE_ISTAT": "065089",
+      "civico_geocodificato": 3,
+      "fuori_limite_comunale": 0,
+      "totale": 3,
+      "civici_da_altri_comuni": 0
+    },
+    {
       "CODICE_ISTAT": "065090",
       "civico_geocodificato": 2821,
       "fuori_limite_comunale": 0,
@@ -25491,6 +25540,13 @@
       "civici_da_altri_comuni": 0
     },
     {
+      "CODICE_ISTAT": "065094",
+      "civico_geocodificato": 2,
+      "fuori_limite_comunale": 0,
+      "totale": 2,
+      "civici_da_altri_comuni": 0
+    },
+    {
       "CODICE_ISTAT": "065095",
       "civico_geocodificato": 2639,
       "fuori_limite_comunale": 0,
@@ -25499,9 +25555,9 @@
     },
     {
       "CODICE_ISTAT": "065096",
-      "civico_geocodificato": 1313,
+      "civico_geocodificato": 1312,
       "fuori_limite_comunale": 0,
-      "totale": 1313,
+      "totale": 1312,
       "civici_da_altri_comuni": 0
     },
     {
@@ -25677,7 +25733,7 @@
       "civico_geocodificato": 2549,
       "fuori_limite_comunale": 2,
       "totale": 2551,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 3
     },
     {
       "CODICE_ISTAT": "065129",
@@ -25975,9 +26031,9 @@
     },
     {
       "CODICE_ISTAT": "066025",
-      "civico_geocodificato": 3235,
+      "civico_geocodificato": 3263,
       "fuori_limite_comunale": 0,
-      "totale": 3235,
+      "totale": 3263,
       "civici_da_altri_comuni": 0
     },
     {
@@ -26143,9 +26199,9 @@
     },
     {
       "CODICE_ISTAT": "066049",
-      "civico_geocodificato": 15898,
+      "civico_geocodificato": 16272,
       "fuori_limite_comunale": 7,
-      "totale": 15905,
+      "totale": 16279,
       "civici_da_altri_comuni": 20
     },
     {
@@ -26381,9 +26437,9 @@
     },
     {
       "CODICE_ISTAT": "066085",
-      "civico_geocodificato": 2546,
+      "civico_geocodificato": 2545,
       "fuori_limite_comunale": 0,
-      "totale": 2546,
+      "totale": 2545,
       "civici_da_altri_comuni": 8
     },
     {
@@ -26836,16 +26892,16 @@
     },
     {
       "CODICE_ISTAT": "068011",
-      "civico_geocodificato": 3885,
-      "fuori_limite_comunale": 29,
-      "totale": 3914,
+      "civico_geocodificato": 3911,
+      "fuori_limite_comunale": 4,
+      "totale": 3915,
       "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "068012",
-      "civico_geocodificato": 4787,
+      "civico_geocodificato": 4788,
       "fuori_limite_comunale": 0,
-      "totale": 4787,
+      "totale": 4788,
       "civici_da_altri_comuni": 0
     },
     {
@@ -26902,7 +26958,7 @@
       "civico_geocodificato": 2125,
       "fuori_limite_comunale": 0,
       "totale": 2125,
-      "civici_da_altri_comuni": 26
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "068026",
@@ -27112,13 +27168,13 @@
       "civico_geocodificato": 1166,
       "fuori_limite_comunale": 0,
       "totale": 1166,
-      "civici_da_altri_comuni": 6
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "069015",
-      "civico_geocodificato": 3361,
+      "civico_geocodificato": 3357,
       "fuori_limite_comunale": 0,
-      "totale": 3361,
+      "totale": 3357,
       "civici_da_altri_comuni": 2
     },
     {
@@ -27266,7 +27322,7 @@
       "civico_geocodificato": 866,
       "fuori_limite_comunale": 0,
       "totale": 866,
-      "civici_da_altri_comuni": 7
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "069039",
@@ -27298,9 +27354,9 @@
     },
     {
       "CODICE_ISTAT": "069046",
-      "civico_geocodificato": 15393,
+      "civico_geocodificato": 15394,
       "fuori_limite_comunale": 0,
-      "totale": 15393,
+      "totale": 15394,
       "civici_da_altri_comuni": 0
     },
     {
@@ -27308,7 +27364,7 @@
       "civico_geocodificato": 1052,
       "fuori_limite_comunale": 0,
       "totale": 1052,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "069048",
@@ -27322,7 +27378,7 @@
       "civico_geocodificato": 910,
       "fuori_limite_comunale": 0,
       "totale": 910,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "069050",
@@ -27406,7 +27462,7 @@
       "civico_geocodificato": 907,
       "fuori_limite_comunale": 0,
       "totale": 907,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "069062",
@@ -27497,7 +27553,7 @@
       "civico_geocodificato": 1701,
       "fuori_limite_comunale": 0,
       "totale": 1701,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "069076",
@@ -27515,8 +27571,8 @@
     },
     {
       "CODICE_ISTAT": "069079",
-      "civico_geocodificato": 1479,
-      "fuori_limite_comunale": 43,
+      "civico_geocodificato": 1520,
+      "fuori_limite_comunale": 2,
       "totale": 1522,
       "civici_da_altri_comuni": 1
     },
@@ -28180,9 +28236,9 @@
     },
     {
       "CODICE_ISTAT": "070080",
-      "civico_geocodificato": 2332,
+      "civico_geocodificato": 2329,
       "fuori_limite_comunale": 2,
-      "totale": 2334,
+      "totale": 2331,
       "civici_da_altri_comuni": 0
     },
     {
@@ -28334,9 +28390,9 @@
     },
     {
       "CODICE_ISTAT": "071033",
-      "civico_geocodificato": 8489,
+      "civico_geocodificato": 8490,
       "fuori_limite_comunale": 0,
-      "totale": 8489,
+      "totale": 8490,
       "civici_da_altri_comuni": 0
     },
     {
@@ -28439,9 +28495,9 @@
     },
     {
       "CODICE_ISTAT": "071059",
-      "civico_geocodificato": 7053,
+      "civico_geocodificato": 7054,
       "fuori_limite_comunale": 0,
-      "totale": 7053,
+      "totale": 7054,
       "civici_da_altri_comuni": 4
     },
     {
@@ -28481,9 +28537,9 @@
     },
     {
       "CODICE_ISTAT": "072004",
-      "civico_geocodificato": 31303,
+      "civico_geocodificato": 31420,
       "fuori_limite_comunale": 0,
-      "totale": 31303,
+      "totale": 31420,
       "civici_da_altri_comuni": 0
     },
     {
@@ -28635,9 +28691,9 @@
     },
     {
       "CODICE_ISTAT": "072037",
-      "civico_geocodificato": 67,
+      "civico_geocodificato": 68,
       "fuori_limite_comunale": 0,
-      "totale": 67,
+      "totale": 68,
       "civici_da_altri_comuni": 41
     },
     {
@@ -28656,9 +28712,9 @@
     },
     {
       "CODICE_ISTAT": "072040",
-      "civico_geocodificato": 16,
+      "civico_geocodificato": 17,
       "fuori_limite_comunale": 0,
-      "totale": 16,
+      "totale": 17,
       "civici_da_altri_comuni": 0
     },
     {
@@ -28810,9 +28866,9 @@
     },
     {
       "CODICE_ISTAT": "073019",
-      "civico_geocodificato": 7033,
+      "civico_geocodificato": 7058,
       "fuori_limite_comunale": 0,
-      "totale": 7033,
+      "totale": 7058,
       "civici_da_altri_comuni": 0
     },
     {
@@ -28831,9 +28887,9 @@
     },
     {
       "CODICE_ISTAT": "073027",
-      "civico_geocodificato": 46519,
+      "civico_geocodificato": 46521,
       "fuori_limite_comunale": 11,
-      "totale": 46530,
+      "totale": 46532,
       "civici_da_altri_comuni": 41
     },
     {
@@ -28887,9 +28943,9 @@
     },
     {
       "CODICE_ISTAT": "074007",
-      "civico_geocodificato": 26176,
+      "civico_geocodificato": 24836,
       "fuori_limite_comunale": 0,
-      "totale": 26176,
+      "totale": 24836,
       "civici_da_altri_comuni": 2
     },
     {
@@ -28995,7 +29051,7 @@
       "civico_geocodificato": 12516,
       "fuori_limite_comunale": 0,
       "totale": 12516,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "075006",
@@ -29167,16 +29223,16 @@
     },
     {
       "CODICE_ISTAT": "075034",
-      "civico_geocodificato": 6479,
+      "civico_geocodificato": 6480,
       "fuori_limite_comunale": 0,
-      "totale": 6479,
+      "totale": 6480,
       "civici_da_altri_comuni": 48
     },
     {
       "CODICE_ISTAT": "075035",
-      "civico_geocodificato": 48075,
+      "civico_geocodificato": 48105,
       "fuori_limite_comunale": 1,
-      "totale": 48076,
+      "totale": 48106,
       "civici_da_altri_comuni": 233
     },
     {
@@ -29202,9 +29258,9 @@
     },
     {
       "CODICE_ISTAT": "075040",
-      "civico_geocodificato": 6933,
+      "civico_geocodificato": 6937,
       "fuori_limite_comunale": 0,
-      "totale": 6933,
+      "totale": 6937,
       "civici_da_altri_comuni": 2
     },
     {
@@ -29219,7 +29275,7 @@
       "civico_geocodificato": 8761,
       "fuori_limite_comunale": 0,
       "totale": 8761,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "075045",
@@ -29265,9 +29321,9 @@
     },
     {
       "CODICE_ISTAT": "075052",
-      "civico_geocodificato": 34890,
+      "civico_geocodificato": 34887,
       "fuori_limite_comunale": 0,
-      "totale": 34890,
+      "totale": 34887,
       "civici_da_altri_comuni": 5
     },
     {
@@ -29307,9 +29363,9 @@
     },
     {
       "CODICE_ISTAT": "075059",
-      "civico_geocodificato": 7110,
+      "civico_geocodificato": 7120,
       "fuori_limite_comunale": 0,
-      "totale": 7110,
+      "totale": 7120,
       "civici_da_altri_comuni": 0
     },
     {
@@ -29321,8 +29377,8 @@
     },
     {
       "CODICE_ISTAT": "075063",
-      "civico_geocodificato": 11346,
-      "fuori_limite_comunale": 24,
+      "civico_geocodificato": 11370,
+      "fuori_limite_comunale": 0,
       "totale": 11370,
       "civici_da_altri_comuni": 12
     },
@@ -29471,7 +29527,7 @@
       "civico_geocodificato": 10436,
       "fuori_limite_comunale": 12,
       "totale": 10448,
-      "civici_da_altri_comuni": 6
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "075086",
@@ -29503,9 +29559,9 @@
     },
     {
       "CODICE_ISTAT": "075090",
-      "civico_geocodificato": 18693,
+      "civico_geocodificato": 18795,
       "fuori_limite_comunale": 0,
-      "totale": 18693,
+      "totale": 18795,
       "civici_da_altri_comuni": 0
     },
     {
@@ -29524,9 +29580,9 @@
     },
     {
       "CODICE_ISTAT": "075093",
-      "civico_geocodificato": 308,
+      "civico_geocodificato": 310,
       "fuori_limite_comunale": 0,
-      "totale": 308,
+      "totale": 310,
       "civici_da_altri_comuni": 0
     },
     {
@@ -29541,7 +29597,7 @@
       "civico_geocodificato": 2390,
       "fuori_limite_comunale": 0,
       "totale": 2390,
-      "civici_da_altri_comuni": 8
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "075097",
@@ -29706,9 +29762,9 @@
     },
     {
       "CODICE_ISTAT": "076028",
-      "civico_geocodificato": 953,
+      "civico_geocodificato": 963,
       "fuori_limite_comunale": 10,
-      "totale": 963,
+      "totale": 973,
       "civici_da_altri_comuni": 34
     },
     {
@@ -29912,7 +29968,7 @@
       "civico_geocodificato": 24815,
       "fuori_limite_comunale": 13,
       "totale": 24828,
-      "civici_da_altri_comuni": 44
+      "civici_da_altri_comuni": 34
     },
     {
       "CODICE_ISTAT": "076064",
@@ -30189,9 +30245,9 @@
     },
     {
       "CODICE_ISTAT": "077014",
-      "civico_geocodificato": 17762,
+      "civico_geocodificato": 17769,
       "fuori_limite_comunale": 0,
-      "totale": 17762,
+      "totale": 17769,
       "civici_da_altri_comuni": 0
     },
     {
@@ -30283,7 +30339,7 @@
       "civico_geocodificato": 1931,
       "fuori_limite_comunale": 0,
       "totale": 1931,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "078003",
@@ -30311,7 +30367,7 @@
       "civico_geocodificato": 7686,
       "fuori_limite_comunale": 5,
       "totale": 7691,
-      "civici_da_altri_comuni": 9
+      "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "078011",
@@ -30339,7 +30395,7 @@
       "civico_geocodificato": 6569,
       "fuori_limite_comunale": 0,
       "totale": 6569,
-      "civici_da_altri_comuni": 5
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "078018",
@@ -30388,7 +30444,7 @@
       "civico_geocodificato": 3751,
       "fuori_limite_comunale": 0,
       "totale": 3751,
-      "civici_da_altri_comuni": 18
+      "civici_da_altri_comuni": 16
     },
     {
       "CODICE_ISTAT": "078032",
@@ -30399,9 +30455,9 @@
     },
     {
       "CODICE_ISTAT": "078033",
-      "civico_geocodificato": 14824,
+      "civico_geocodificato": 14830,
       "fuori_limite_comunale": 0,
-      "totale": 14824,
+      "totale": 14830,
       "civici_da_altri_comuni": 2
     },
     {
@@ -30448,8 +30504,8 @@
     },
     {
       "CODICE_ISTAT": "078040",
-      "civico_geocodificato": 2953,
-      "fuori_limite_comunale": 25,
+      "civico_geocodificato": 2978,
+      "fuori_limite_comunale": 0,
       "totale": 2978,
       "civici_da_altri_comuni": 0
     },
@@ -30476,9 +30532,9 @@
     },
     {
       "CODICE_ISTAT": "078045",
-      "civico_geocodificato": 23101,
+      "civico_geocodificato": 23103,
       "fuori_limite_comunale": 0,
-      "totale": 23101,
+      "totale": 23103,
       "civici_da_altri_comuni": 23
     },
     {
@@ -30507,7 +30563,7 @@
       "civico_geocodificato": 4498,
       "fuori_limite_comunale": 0,
       "totale": 4498,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "078052",
@@ -30553,9 +30609,9 @@
     },
     {
       "CODICE_ISTAT": "078058",
-      "civico_geocodificato": 3716,
+      "civico_geocodificato": 3720,
       "fuori_limite_comunale": 0,
-      "totale": 3716,
+      "totale": 3720,
       "civici_da_altri_comuni": 0
     },
     {
@@ -31004,7 +31060,7 @@
       "civico_geocodificato": 8196,
       "fuori_limite_comunale": 0,
       "totale": 8196,
-      "civici_da_altri_comuni": 14
+      "civici_da_altri_comuni": 9
     },
     {
       "CODICE_ISTAT": "078145",
@@ -31074,7 +31130,7 @@
       "civico_geocodificato": 31525,
       "fuori_limite_comunale": 0,
       "totale": 31525,
-      "civici_da_altri_comuni": 23
+      "civici_da_altri_comuni": 22
     },
     {
       "CODICE_ISTAT": "079002",
@@ -31141,10 +31197,10 @@
     },
     {
       "CODICE_ISTAT": "079023",
-      "civico_geocodificato": 32481,
+      "civico_geocodificato": 32487,
       "fuori_limite_comunale": 0,
-      "totale": 32481,
-      "civici_da_altri_comuni": 263
+      "totale": 32487,
+      "civici_da_altri_comuni": 256
     },
     {
       "CODICE_ISTAT": "079025",
@@ -31557,7 +31613,7 @@
       "civico_geocodificato": 44,
       "fuori_limite_comunale": 0,
       "totale": 44,
-      "civici_da_altri_comuni": 15
+      "civici_da_altri_comuni": 20
     },
     {
       "CODICE_ISTAT": "080009",
@@ -31680,9 +31736,9 @@
     },
     {
       "CODICE_ISTAT": "080036",
-      "civico_geocodificato": 1496,
+      "civico_geocodificato": 1402,
       "fuori_limite_comunale": 8,
-      "totale": 1504,
+      "totale": 1410,
       "civici_da_altri_comuni": 1
     },
     {
@@ -31799,9 +31855,9 @@
     },
     {
       "CODICE_ISTAT": "080057",
-      "civico_geocodificato": 9128,
+      "civico_geocodificato": 9129,
       "fuori_limite_comunale": 0,
-      "totale": 9128,
+      "totale": 9129,
       "civici_da_altri_comuni": 18
     },
     {
@@ -31834,9 +31890,9 @@
     },
     {
       "CODICE_ISTAT": "080063",
-      "civico_geocodificato": 53,
+      "civico_geocodificato": 54,
       "fuori_limite_comunale": 0,
-      "totale": 53,
+      "totale": 54,
       "civici_da_altri_comuni": 174
     },
     {
@@ -31981,9 +32037,9 @@
     },
     {
       "CODICE_ISTAT": "080093",
-      "civico_geocodificato": 11783,
+      "civico_geocodificato": 11681,
       "fuori_limite_comunale": 23,
-      "totale": 11806,
+      "totale": 11704,
       "civici_da_altri_comuni": 22
     },
     {
@@ -32016,9 +32072,9 @@
     },
     {
       "CODICE_ISTAT": "081001",
-      "civico_geocodificato": 43518,
+      "civico_geocodificato": 43574,
       "fuori_limite_comunale": 0,
-      "totale": 43518,
+      "totale": 43574,
       "civici_da_altri_comuni": 76
     },
     {
@@ -32086,9 +32142,9 @@
     },
     {
       "CODICE_ISTAT": "081013",
-      "civico_geocodificato": 11256,
+      "civico_geocodificato": 11247,
       "fuori_limite_comunale": 0,
-      "totale": 11256,
+      "totale": 11247,
       "civici_da_altri_comuni": 0
     },
     {
@@ -32114,9 +32170,9 @@
     },
     {
       "CODICE_ISTAT": "081022",
-      "civico_geocodificato": 13503,
+      "civico_geocodificato": 13494,
       "fuori_limite_comunale": 0,
-      "totale": 13503,
+      "totale": 13494,
       "civici_da_altri_comuni": 0
     },
     {
@@ -32331,8 +32387,8 @@
     },
     {
       "CODICE_ISTAT": "082043",
-      "civico_geocodificato": 2664,
-      "fuori_limite_comunale": 5,
+      "civico_geocodificato": 2669,
+      "fuori_limite_comunale": 0,
       "totale": 2669,
       "civici_da_altri_comuni": 8
     },
@@ -32387,16 +32443,16 @@
     },
     {
       "CODICE_ISTAT": "082053",
-      "civico_geocodificato": 165008,
+      "civico_geocodificato": 165003,
       "fuori_limite_comunale": 0,
-      "totale": 165008,
+      "totale": 165003,
       "civici_da_altri_comuni": 876
     },
     {
       "CODICE_ISTAT": "082054",
-      "civico_geocodificato": 24389,
+      "civico_geocodificato": 23228,
       "fuori_limite_comunale": 0,
-      "totale": 24389,
+      "totale": 23228,
       "civici_da_altri_comuni": 235
     },
     {
@@ -32457,16 +32513,16 @@
     },
     {
       "CODICE_ISTAT": "082070",
-      "civico_geocodificato": 10904,
+      "civico_geocodificato": 10905,
       "fuori_limite_comunale": 0,
-      "totale": 10904,
+      "totale": 10905,
       "civici_da_altri_comuni": 84
     },
     {
       "CODICE_ISTAT": "082071",
-      "civico_geocodificato": 9816,
+      "civico_geocodificato": 9812,
       "fuori_limite_comunale": 0,
-      "totale": 9816,
+      "totale": 9812,
       "civici_da_altri_comuni": 1
     },
     {
@@ -32502,7 +32558,7 @@
       "civico_geocodificato": 8908,
       "fuori_limite_comunale": 2,
       "totale": 8910,
-      "civici_da_altri_comuni": 7
+      "civici_da_altri_comuni": 3
     },
     {
       "CODICE_ISTAT": "082081",
@@ -32793,9 +32849,9 @@
     },
     {
       "CODICE_ISTAT": "083048",
-      "civico_geocodificato": 2639,
+      "civico_geocodificato": 2774,
       "fuori_limite_comunale": 0,
-      "totale": 2639,
+      "totale": 2774,
       "civici_da_altri_comuni": 270
     },
     {
@@ -32877,9 +32933,9 @@
     },
     {
       "CODICE_ISTAT": "083060",
-      "civico_geocodificato": 3419,
-      "fuori_limite_comunale": 0,
-      "totale": 3419,
+      "civico_geocodificato": 3290,
+      "fuori_limite_comunale": 123,
+      "totale": 3413,
       "civici_da_altri_comuni": 26
     },
     {
@@ -32912,9 +32968,9 @@
     },
     {
       "CODICE_ISTAT": "083066",
-      "civico_geocodificato": 8675,
+      "civico_geocodificato": 8681,
       "fuori_limite_comunale": 1,
-      "totale": 8676,
+      "totale": 8682,
       "civici_da_altri_comuni": 121
     },
     {
@@ -33090,7 +33146,7 @@
       "civico_geocodificato": 3490,
       "fuori_limite_comunale": 24,
       "totale": 3514,
-      "civici_da_altri_comuni": 80
+      "civici_da_altri_comuni": 88
     },
     {
       "CODICE_ISTAT": "083099",
@@ -33115,8 +33171,8 @@
     },
     {
       "CODICE_ISTAT": "083103",
-      "civico_geocodificato": 1334,
-      "fuori_limite_comunale": 0,
+      "civico_geocodificato": 1326,
+      "fuori_limite_comunale": 8,
       "totale": 1334,
       "civici_da_altri_comuni": 22
     },
@@ -33157,9 +33213,9 @@
     },
     {
       "CODICE_ISTAT": "084001",
-      "civico_geocodificato": 29338,
+      "civico_geocodificato": 29340,
       "fuori_limite_comunale": 503,
-      "totale": 29841,
+      "totale": 29843,
       "civici_da_altri_comuni": 24
     },
     {
@@ -33241,9 +33297,9 @@
     },
     {
       "CODICE_ISTAT": "084021",
-      "civico_geocodificato": 23297,
+      "civico_geocodificato": 23305,
       "fuori_limite_comunale": 3,
-      "totale": 23300,
+      "totale": 23308,
       "civici_da_altri_comuni": 8
     },
     {
@@ -33318,9 +33374,9 @@
     },
     {
       "CODICE_ISTAT": "084038",
-      "civico_geocodificato": 55,
+      "civico_geocodificato": 58,
       "fuori_limite_comunale": 0,
-      "totale": 55,
+      "totale": 58,
       "civici_da_altri_comuni": 0
     },
     {
@@ -33619,9 +33675,9 @@
     },
     {
       "CODICE_ISTAT": "087015",
-      "civico_geocodificato": 83674,
+      "civico_geocodificato": 83677,
       "fuori_limite_comunale": 0,
-      "totale": 83674,
+      "totale": 83677,
       "civici_da_altri_comuni": 442
     },
     {
@@ -33710,9 +33766,9 @@
     },
     {
       "CODICE_ISTAT": "087029",
-      "civico_geocodificato": 16934,
+      "civico_geocodificato": 16958,
       "fuori_limite_comunale": 0,
-      "totale": 16934,
+      "totale": 16958,
       "civici_da_altri_comuni": 60
     },
     {
@@ -33906,9 +33962,9 @@
     },
     {
       "CODICE_ISTAT": "088003",
-      "civico_geocodificato": 23700,
+      "civico_geocodificato": 23708,
       "fuori_limite_comunale": 0,
-      "totale": 23700,
+      "totale": 23708,
       "civici_da_altri_comuni": 0
     },
     {
@@ -33965,7 +34021,7 @@
       "civico_geocodificato": 10790,
       "fuori_limite_comunale": 0,
       "totale": 10790,
-      "civici_da_altri_comuni": 2
+      "civici_da_altri_comuni": 8
     },
     {
       "CODICE_ISTAT": "089005",
@@ -34081,9 +34137,9 @@
     },
     {
       "CODICE_ISTAT": "090003",
-      "civico_geocodificato": 18470,
+      "civico_geocodificato": 18635,
       "fuori_limite_comunale": 0,
-      "totale": 18470,
+      "totale": 18635,
       "civici_da_altri_comuni": 0
     },
     {
@@ -34147,7 +34203,7 @@
       "civico_geocodificato": 2848,
       "fuori_limite_comunale": 0,
       "totale": 2848,
-      "civici_da_altri_comuni": 4
+      "civici_da_altri_comuni": 2
     },
     {
       "CODICE_ISTAT": "090022",
@@ -34315,7 +34371,7 @@
       "civico_geocodificato": 3905,
       "fuori_limite_comunale": 0,
       "totale": 3905,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "090063",
@@ -34364,7 +34420,7 @@
       "civico_geocodificato": 8354,
       "fuori_limite_comunale": 1,
       "totale": 8355,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "090071",
@@ -34445,9 +34501,9 @@
     },
     {
       "CODICE_ISTAT": "090085",
-      "civico_geocodificato": 1004,
-      "fuori_limite_comunale": 13,
-      "totale": 1017,
+      "civico_geocodificato": 1015,
+      "fuori_limite_comunale": 0,
+      "totale": 1015,
       "civici_da_altri_comuni": 4
     },
     {
@@ -34455,7 +34511,7 @@
       "civico_geocodificato": 855,
       "fuori_limite_comunale": 0,
       "totale": 855,
-      "civici_da_altri_comuni": 3
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "090088",
@@ -34487,9 +34543,9 @@
     },
     {
       "CODICE_ISTAT": "090092",
-      "civico_geocodificato": 2139,
+      "civico_geocodificato": 10867,
       "fuori_limite_comunale": 0,
-      "totale": 2139,
+      "totale": 10867,
       "civici_da_altri_comuni": 1
     },
     {
@@ -34858,16 +34914,16 @@
     },
     {
       "CODICE_ISTAT": "092075",
-      "civico_geocodificato": 3386,
+      "civico_geocodificato": 3393,
       "fuori_limite_comunale": 0,
-      "totale": 3386,
+      "totale": 3393,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "092080",
-      "civico_geocodificato": 10841,
+      "civico_geocodificato": 10843,
       "fuori_limite_comunale": 1,
-      "totale": 10842,
+      "totale": 10844,
       "civici_da_altri_comuni": 40
     },
     {
@@ -34893,9 +34949,9 @@
     },
     {
       "CODICE_ISTAT": "093008",
-      "civico_geocodificato": 1248,
+      "civico_geocodificato": 1249,
       "fuori_limite_comunale": 0,
-      "totale": 1248,
+      "totale": 1249,
       "civici_da_altri_comuni": 0
     },
     {
@@ -34949,9 +35005,9 @@
     },
     {
       "CODICE_ISTAT": "093033",
-      "civico_geocodificato": 12668,
+      "civico_geocodificato": 12671,
       "fuori_limite_comunale": 0,
-      "totale": 12668,
+      "totale": 12671,
       "civici_da_altri_comuni": 0
     },
     {
@@ -34991,9 +35047,9 @@
     },
     {
       "CODICE_ISTAT": "093053",
-      "civico_geocodificato": 2300,
+      "civico_geocodificato": 2298,
       "fuori_limite_comunale": 0,
-      "totale": 2300,
+      "totale": 2298,
       "civici_da_altri_comuni": 0
     },
     {
@@ -35106,7 +35162,7 @@
       "civico_geocodificato": 2294,
       "fuori_limite_comunale": 0,
       "totale": 2294,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "094023",
@@ -35565,9 +35621,9 @@
     },
     {
       "CODICE_ISTAT": "095082",
-      "civico_geocodificato": 2171,
+      "civico_geocodificato": 2243,
       "fuori_limite_comunale": 0,
-      "totale": 2171,
+      "totale": 2243,
       "civici_da_altri_comuni": 0
     },
     {
@@ -35617,7 +35673,7 @@
       "civico_geocodificato": 15287,
       "fuori_limite_comunale": 29,
       "totale": 15316,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "096005",
@@ -35656,9 +35712,9 @@
     },
     {
       "CODICE_ISTAT": "096016",
-      "civico_geocodificato": 1608,
+      "civico_geocodificato": 1609,
       "fuori_limite_comunale": 0,
-      "totale": 1608,
+      "totale": 1609,
       "civici_da_altri_comuni": 0
     },
     {
@@ -35796,9 +35852,9 @@
     },
     {
       "CODICE_ISTAT": "096047",
-      "civico_geocodificato": 1840,
+      "civico_geocodificato": 1841,
       "fuori_limite_comunale": 0,
-      "totale": 1840,
+      "totale": 1841,
       "civici_da_altri_comuni": 0
     },
     {
@@ -35862,7 +35918,7 @@
       "civico_geocodificato": 885,
       "fuori_limite_comunale": 0,
       "totale": 885,
-      "civici_da_altri_comuni": 0
+      "civici_da_altri_comuni": 1
     },
     {
       "CODICE_ISTAT": "096072",
@@ -35887,9 +35943,9 @@
     },
     {
       "CODICE_ISTAT": "096077",
-      "civico_geocodificato": 2818,
+      "civico_geocodificato": 2815,
       "fuori_limite_comunale": 1,
-      "totale": 2819,
+      "totale": 2816,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36293,9 +36349,9 @@
     },
     {
       "CODICE_ISTAT": "097092",
-      "civico_geocodificato": 1559,
+      "civico_geocodificato": 1528,
       "fuori_limite_comunale": 0,
-      "totale": 1559,
+      "totale": 1528,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36321,9 +36377,9 @@
     },
     {
       "CODICE_ISTAT": "098004",
-      "civico_geocodificato": 1848,
+      "civico_geocodificato": 1850,
       "fuori_limite_comunale": 0,
-      "totale": 1848,
+      "totale": 1850,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36454,9 +36510,9 @@
     },
     {
       "CODICE_ISTAT": "098027",
-      "civico_geocodificato": 346,
+      "civico_geocodificato": 347,
       "fuori_limite_comunale": 0,
-      "totale": 346,
+      "totale": 347,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36692,9 +36748,9 @@
     },
     {
       "CODICE_ISTAT": "099014",
-      "civico_geocodificato": 48468,
+      "civico_geocodificato": 48491,
       "fuori_limite_comunale": 0,
-      "totale": 48468,
+      "totale": 48491,
       "civici_da_altri_comuni": 1
     },
     {
@@ -36811,9 +36867,9 @@
     },
     {
       "CODICE_ISTAT": "100002",
-      "civico_geocodificato": 8038,
+      "civico_geocodificato": 8039,
       "fuori_limite_comunale": 0,
-      "totale": 8038,
+      "totale": 8039,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36912,7 +36968,7 @@
       "civico_geocodificato": 16577,
       "fuori_limite_comunale": 179,
       "totale": 16756,
-      "civici_da_altri_comuni": 33
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "101011",
@@ -36923,9 +36979,9 @@
     },
     {
       "CODICE_ISTAT": "101012",
-      "civico_geocodificato": 11351,
+      "civico_geocodificato": 11352,
       "fuori_limite_comunale": 33,
-      "totale": 11384,
+      "totale": 11385,
       "civici_da_altri_comuni": 15
     },
     {
@@ -36937,9 +36993,9 @@
     },
     {
       "CODICE_ISTAT": "101014",
-      "civico_geocodificato": 2772,
-      "fuori_limite_comunale": 59,
-      "totale": 2831,
+      "civico_geocodificato": 2806,
+      "fuori_limite_comunale": 17,
+      "totale": 2823,
       "civici_da_altri_comuni": 0
     },
     {
@@ -36996,7 +37052,7 @@
       "civico_geocodificato": 1406,
       "fuori_limite_comunale": 0,
       "totale": 1406,
-      "civici_da_altri_comuni": 1
+      "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "101027",
@@ -37259,9 +37315,9 @@
     },
     {
       "CODICE_ISTAT": "102047",
-      "civico_geocodificato": 10823,
+      "civico_geocodificato": 10886,
       "fuori_limite_comunale": 0,
-      "totale": 10823,
+      "totale": 10886,
       "civici_da_altri_comuni": 18
     },
     {
@@ -37378,9 +37434,9 @@
     },
     {
       "CODICE_ISTAT": "103024",
-      "civico_geocodificato": 1217,
+      "civico_geocodificato": 1218,
       "fuori_limite_comunale": 0,
-      "totale": 1217,
+      "totale": 1218,
       "civici_da_altri_comuni": 1
     },
     {
@@ -37427,9 +37483,9 @@
     },
     {
       "CODICE_ISTAT": "103035",
-      "civico_geocodificato": 3106,
+      "civico_geocodificato": 3107,
       "fuori_limite_comunale": 0,
-      "totale": 3106,
+      "totale": 3107,
       "civici_da_altri_comuni": 32
     },
     {
@@ -37581,16 +37637,16 @@
     },
     {
       "CODICE_ISTAT": "103075",
-      "civico_geocodificato": 2329,
+      "civico_geocodificato": 2330,
       "fuori_limite_comunale": 0,
-      "totale": 2329,
+      "totale": 2330,
       "civici_da_altri_comuni": 4
     },
     {
       "CODICE_ISTAT": "103077",
-      "civico_geocodificato": 857,
+      "civico_geocodificato": 861,
       "fuori_limite_comunale": 0,
-      "totale": 857,
+      "totale": 861,
       "civici_da_altri_comuni": 1
     },
     {
@@ -37637,9 +37693,9 @@
     },
     {
       "CODICE_ISTAT": "108008",
-      "civico_geocodificato": 3511,
+      "civico_geocodificato": 3512,
       "fuori_limite_comunale": 0,
-      "totale": 3511,
+      "totale": 3512,
       "civici_da_altri_comuni": 1
     },
     {
@@ -37686,16 +37742,16 @@
     },
     {
       "CODICE_ISTAT": "108019",
-      "civico_geocodificato": 8509,
+      "civico_geocodificato": 8517,
       "fuori_limite_comunale": 0,
-      "totale": 8509,
+      "totale": 8517,
       "civici_da_altri_comuni": 0
     },
     {
       "CODICE_ISTAT": "108020",
-      "civico_geocodificato": 2003,
+      "civico_geocodificato": 2012,
       "fuori_limite_comunale": 0,
-      "totale": 2003,
+      "totale": 2012,
       "civici_da_altri_comuni": 0
     },
     {
@@ -37707,9 +37763,9 @@
     },
     {
       "CODICE_ISTAT": "108023",
-      "civico_geocodificato": 10229,
+      "civico_geocodificato": 10221,
       "fuori_limite_comunale": 0,
-      "totale": 10229,
+      "totale": 10221,
       "civici_da_altri_comuni": 0
     },
     {
@@ -37805,9 +37861,9 @@
     },
     {
       "CODICE_ISTAT": "108047",
-      "civico_geocodificato": 1398,
+      "civico_geocodificato": 1400,
       "fuori_limite_comunale": 0,
-      "totale": 1398,
+      "totale": 1400,
       "civici_da_altri_comuni": 0
     },
     {
@@ -38001,9 +38057,9 @@
     },
     {
       "CODICE_ISTAT": "109033",
-      "civico_geocodificato": 136,
+      "civico_geocodificato": 143,
       "fuori_limite_comunale": 0,
-      "totale": 136,
+      "totale": 143,
       "civici_da_altri_comuni": 0
     },
     {
@@ -38043,9 +38099,9 @@
     },
     {
       "CODICE_ISTAT": "110001",
-      "civico_geocodificato": 47779,
+      "civico_geocodificato": 47781,
       "fuori_limite_comunale": 0,
-      "totale": 47779,
+      "totale": 47781,
       "civici_da_altri_comuni": 0
     },
     {
@@ -38243,6 +38299,13 @@
       "fuori_limite_comunale": 0,
       "totale": 2355,
       "civici_da_altri_comuni": 0
+    },
+    {
+      "CODICE_ISTAT": "111041",
+      "civico_geocodificato": 2,
+      "fuori_limite_comunale": 0,
+      "totale": 2,
+      "civici_da_altri_comuni": 3
     },
     {
       "CODICE_ISTAT": "111042",
@@ -38512,9 +38575,9 @@
     },
     {
       "CODICE_ISTAT": "111107",
-      "civico_geocodificato": 1415,
+      "civico_geocodificato": 1416,
       "fuori_limite_comunale": 0,
-      "totale": 1415,
+      "totale": 1416,
       "civici_da_altri_comuni": 0
     }
   ]
